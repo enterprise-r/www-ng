@@ -186,7 +186,7 @@
   <rect x="32" y="1060" width="1376" height="56" rx="8" fill="#181820" stroke="#3F2C53"/>
   <text class="mono" x="48" y="1084" fill="#96C5CF" font-size="13">DNS</text>
   <text class="body" x="96" y="1084" fill="#E0E6E2" font-size="14">docs#27, assigned to enterprise-r-bots, after the Pages domain is set. ng CNAME enterprise-r.github.io.</text>
-  <text class="body" x="96" y="1104" fill="#B6C1CC" font-size="14">No new challenge TXT, and no CNAME file in git. A Squarespace sign-in goes to the Founder. Mounts stay under /r/media/projects/.</text>
+  <text class="body" x="96" y="1104" fill="#B6C1CC" font-size="14">No new challenge TXT, and no CNAME file in git. A Squarespace sign-in goes to the Founder. Mounts stay under r/media/projects/.</text>
 
   <text class="mono" x="32" y="1152" fill="#E4D58B" font-size="13">03</text>
   <text class="head" x="64" y="1154" fill="#FFF3E6" font-size="22">Filed, and the order they can close</text>
@@ -279,7 +279,7 @@
 
   <rect x="32" y="2028" width="1376" height="88" rx="8" fill="#181820" stroke="#3F2C53"/>
   <text class="mono" x="48" y="2056" fill="#E4D58B" font-size="12">AFTER THE MOUNTS EXIST</text>
-  <text class="body" x="48" y="2082" fill="#B6C1CC" font-size="14">Each machine runs mani sync, adds upstream on the www-ng checkout, and deletes the old website checkout. Point engy's look path at /r/media/projects/www-prod.</text>
+  <text class="body" x="48" y="2082" fill="#B6C1CC" font-size="14">Each machine runs mani sync, adds upstream on the www-ng checkout, and deletes the old website checkout. Point engy's look path at r/media/projects/www-prod.</text>
   <text class="body" x="48" y="2104" fill="#B6C1CC" font-size="14">Confirm www and the apex still serve production and stay indexable.</text>
 
   <rect x="32" y="2132" width="1376" height="48" rx="8" fill="#181820" stroke="#3F2C53"/>
