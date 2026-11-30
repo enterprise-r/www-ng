@@ -31,14 +31,11 @@ A new page is a file in `src/pages/` that uses the `Base` layout. About imports 
 
 ## Sites
 
-The same code serves two sites from two repositories:
+This repository is the code for the company site. The staging preview is
+`https://ng.enterprise-r.com/`, deployed from `www`. Production is the
+server `https://www.enterprise-r.com/`.
 
-| Repository | Site | Deploys from |
-|---|---|---|
-| `enterprise-r/www-prod` | `https://www.enterprise-r.com/` (production) | `main` |
-| `enterprise-r/www-ng` | `https://ng.enterprise-r.com/` (staging preview) | `www` |
-
-How the two sites are operated, including promotion and deploy variables, is in `r/sys/github/repositories/www-ng.md` and `r/sys/github/repositories/www-prod.md`.
+How the sites are operated, including promotion and deploy variables, is in `r/sys/github/repositories/www-ng.md`.
 
 Company links in the content (QR, footer, contact) stay `www.enterprise-r.com` on both sites.
 
