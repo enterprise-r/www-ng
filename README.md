@@ -1,8 +1,13 @@
 # www.enterprise-r.com
 
-The Enterprise-R website. Public repo (needed for GitHub Pages on the Free tier). Built with [Astro](https://astro.build), plain HTML/CSS, no frameworks.
+This repository is public. Anyone working here, human or bot, follows
+the stricter public-repository rule at `r/docs/system/git.md`. Internal
+details are referenced only as R-Sys paths, never as private URLs and
+never by copying their contents.
 
-Part of [enterprise-r/project-foundation](https://github.com/enterprise-r/project-foundation). Brand files come from [enterprise-r/project-branding](https://github.com/enterprise-r/project-branding), vendored from git or from a release. Each `vendor/MANIFEST` line is taken verbatim from branding's `MANIFEST` for that file.
+The Enterprise-R website. Built with [Astro](https://astro.build), plain HTML/CSS, no frameworks.
+
+Sources for the site live at `r/projects/foundation`. Brand files come from `r/projects/branding`, vendored from git or from a release. Each `vendor/MANIFEST` line is taken verbatim from branding's `MANIFEST` for that file.
 
 Pages: Home (`/`), About (`/about/`), Login (`/r/`), 404 (`/404.html`) and `/showcase/`. The showcase is the web UI, linked from the login page. It is `noindex` and not in the sitemap. `/login/` redirects to `/r/`. Nav links say Login. On `/r/` the breadcrumb says Login until Enter, then `demo@ra.hq`.
 
@@ -33,22 +38,13 @@ The same code serves two sites from two repositories:
 | `enterprise-r/www-prod` | `https://www.enterprise-r.com/` (production) | `main` |
 | `enterprise-r/www-ng` | `https://ng.enterprise-r.com/` (staging preview) | `www` |
 
-Work on the site is the recurring mani workline `www` in `www-ng`. `mani run branch -p www-ng BRANCH=www` opens it from `main`, or tracks `origin/www`. Every push to `www` publishes the preview. `mani run pr www-ng=<issue> APPLY=1` opens the `www` → `main` pull request, and landing it promotes: `.github/workflows/promote.yml` fast-forwards `www-ng` `main` to `www-prod` `main`, which then deploys. The push never forces. If `www-prod` `main` has moved ahead, the promotion fails and the two `main` branches need reconciling by hand. A ruleset blocks deleting `www`, so `mani run close` deletes only the local branch, and the next `branch` tracks `origin/www` again.
+How the two sites are operated, including promotion and deploy variables, is in `r/sys/github/repositories/www-ng.md` and `r/sys/github/repositories/www-prod.md`.
 
-What differs between the sites is not committed, so a promotion cannot carry it. Each repository sets it in Settings → Secrets and variables → Actions:
-
-| Variable | Production | Preview |
-|---|---|---|
-| `SITE_URL` | `https://www.enterprise-r.com` | `https://ng.enterprise-r.com` |
-| `DEPLOY_BRANCH` | `main` | `www` |
-| `SITE_NOINDEX` | unset | `true`: every page `noindex`, and `robots.txt` disallows all with no sitemap |
-| `PROMOTE_TO` | unset | `enterprise-r/www-prod` |
-
-The preview also holds the secret `PROMOTE_TOKEN`, a token with Contents write on `www-prod`. Company links in the content (QR, footer, contact) stay `www.enterprise-r.com` on both sites.
+Company links in the content (QR, footer, contact) stay `www.enterprise-r.com` on both sites.
 
 ## Deploy
 
-A push or a `/fast-forward` land to the branch in `DEPLOY_BRANCH` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages in about a minute. Files can be edited on github.com. A CI build without `SITE_URL` fails. Settings → Pages → Source must be **GitHub Actions**.
+A push or a `/ff` land to the branch in `DEPLOY_BRANCH` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages in about a minute. Files can be edited on github.com. A CI build without `SITE_URL` fails. Settings → Pages → Source must be **GitHub Actions**.
 
 ## Local (optional, Node 24)
 
