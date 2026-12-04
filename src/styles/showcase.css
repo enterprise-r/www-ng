@@ -352,7 +352,7 @@ body.sc-temp-shift > * { filter: url(#sc-temp-filter); }
 .sc-temp svg { display: block; }
 
 /* Code blocks carry tabindex="0" so the keyboard can scroll a long line. They take the theme's
-   focus ring. theme/base.css is vendored from project-branding, so the rule lives here. */
+   focus ring. theme/base.css is vendored from media-project-branding, so the rule lives here. */
 .showcase pre[tabindex]:focus-visible {
   outline: 2px solid var(--r-focus);
   outline-offset: 3px;

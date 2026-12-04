@@ -7,7 +7,7 @@ never by copying their contents.
 
 The Enterprise-R website. Built with [Astro](https://astro.build), plain HTML/CSS, no frameworks.
 
-Sources for the site live at `r/projects/foundation`. Brand files come from `r/projects/branding`, vendored from git or from a release. Each `vendor/MANIFEST` line is taken verbatim from branding's `MANIFEST` for that file.
+Sources for the site live at `r/projects/foundation`. Brand files come from `r/media/projects/branding`, vendored from git or from a release. Each `vendor/MANIFEST` line is taken verbatim from branding's `MANIFEST` for that file.
 
 Pages: Home (`/`), About (`/about/`), Login (`/r/`), 404 (`/404.html`) and `/showcase/`. The showcase is the web UI, linked from the login page. It is `noindex` and not in the sitemap. `/login/` redirects to `/r/`. Nav links say Login. On `/r/` the breadcrumb says Login until Enter, then `demo@ra.hq`.
 
