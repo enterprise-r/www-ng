@@ -56,7 +56,7 @@ function fly(el, rect) {
   let running = true;
   let t0 = 0;
 
-  el.alt = "Enterprise-R";
+  el.alt = "enterprise-R";
   el.draggable = false;
   el.classList.add("is-thrown");
 

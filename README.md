@@ -4,7 +4,7 @@ This repository is public. Anyone working here, human or bot, follows the strict
 public-repository rule at `r/docs/system/git.md`. Internal details are referenced only as R-Sys
 paths, never as private URLs and never by copying their contents.
 
-The Enterprise-R website. Built with [Astro](https://astro.build), plain HTML/CSS, no
+The enterprise-R website. Built with [Astro](https://astro.build), plain HTML/CSS, no
 frameworks.
 
 Sources for the site live at `r/projects/foundation`. Brand files come from
