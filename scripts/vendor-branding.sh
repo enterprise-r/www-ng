@@ -12,6 +12,7 @@ set -euo pipefail
 
 map='
 palette/palette.css                           src/styles/palette.css
+palette/palette.json                          src/styles/palette.json
 theme/bar.css                                 src/styles/theme/
 theme/base.css                                src/styles/theme/
 theme/column.css                              src/styles/theme/
