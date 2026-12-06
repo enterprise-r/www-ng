@@ -7,9 +7,9 @@ paths, never as private URLs and never by copying their contents.
 The enterprise-R website. Built with [Astro](https://astro.build), plain HTML/CSS, no
 frameworks.
 
-Sources for the site live at `r/projects/foundation`. Brand files come from
-`r/media/projects/branding`, vendored from git or from a release. Each `vendor/MANIFEST` line
-is taken verbatim from branding's `MANIFEST` for that file.
+Sources for the site live at `r/projects/foundation`. Brand files are branding v1.2.1, copied
+unedited from its release zip by `scripts/vendor-branding.sh`, which maps each to its place in
+the site and checks it by `vendor/MANIFEST`.
 
 Pages: Home (`/`), About (`/about/`), Login (`/r/`), 404 (`/404.html`) and `/showcase/`. The
 showcase is the web UI, linked from the login page. It is `noindex` and not in the sitemap.
