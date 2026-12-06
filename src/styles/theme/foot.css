@@ -2,7 +2,7 @@
    darkest ink (--ui-bg) in Enterprsr, centered, and links to the company site. The link keeps that
    ink; pointing at it fills the word with the striped gradient. Inside .r-page it stays on the bottom
    of the window. Print drops it.
-   <footer class="r-foot"><a href="https://www.enterprise-r.com">Enterprise-R</a></footer> */
+   <footer class="r-foot"><a href="https://www.enterprise-r.com">enterprise-R</a></footer> */
 .r-foot {
   margin: 0;
   padding: var(--r-bar-pad, 0.65rem) var(--r-bar-inline, 1rem);
