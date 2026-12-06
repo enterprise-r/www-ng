@@ -31,7 +31,6 @@
   --r-btn-pad-x: 0.75rem;
   --r-btn-pad-top: 0;
   --r-btn-pad-bottom: 0.3rem;
-  --r-btn-form-h: 2.5rem;
   --r-btn-form-pad-top: 0.2rem;
   --r-btn-form-pad-bottom: 0.4rem;
   --r-btn-tracking: 0.1em;
@@ -85,7 +84,6 @@ button.r-btn[type="reset"]:hover:not(:disabled, [aria-disabled="true"]) { backgr
 }
 
 :is(form .r-btn, .r-group.r-end .r-btn) {
-  --r-btn-h: var(--r-btn-form-h);
   --r-btn-pad-top: var(--r-btn-form-pad-top);
   --r-btn-pad-bottom: var(--r-btn-form-pad-bottom);
 }
@@ -288,12 +286,13 @@ button.r-btn[type="reset"]:hover:not(:disabled, [aria-disabled="true"]) { backgr
 
 /* Panels and cards. A panel is a page-background box with a Border line; a card sits on Lighter
    background. .r-active is the item in focus (Cyan); .r-selected a chosen card
-   (Border fill, Active outline).
+   (Border fill, Active outline, its first heading Cyan).
    <section class="r-panel">…</section>  <div class="r-card r-active">…</div> */
 .r-panel { padding: 1.25rem 1.4rem; background: var(--ui-bg); border: 1px solid var(--ui-fg-dark); border-radius: 1rem; --r-glow-r: 1rem; }
 .r-card { padding: 1.2rem 1.3rem; background: var(--ui-bg-lighter); border: 1px solid var(--ui-fg-dark); border-radius: 1rem; --r-glow-r: 1rem; }
 .r-card.r-active { border-color: var(--ui-cyan); box-shadow: 0 0 0 1px var(--ui-cyan) inset; }
 .r-card.r-selected { background: var(--ui-border); border-color: var(--ui-border-active); }
+.r-card.r-selected > :is(h1, h2, h3, h4, h5, h6):not(:is(h1, h2, h3, h4, h5, h6) ~ *) { color: var(--ui-cyan); }
 :is(.r-panel, .r-card) > :last-child { margin-bottom: 0; }
 
 /* Status pills: a small uppercase label, in the button roles. No role class is generic (Orange);

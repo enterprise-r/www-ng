@@ -211,7 +211,7 @@
   :where(body) { font-stretch: 85%; }
 }
 
-::selection { background-color: var(--ui-green); color: var(--ui-bg); }
+::selection { background-color: var(--ui-cyan); color: var(--ui-bg); }
 
 /* Text */
 :where(h1, h2, h3, h4, h5, h6) {
@@ -340,6 +340,11 @@
 }
 :where(input, textarea, select):where(:disabled) { color: var(--r-text-dim); background: var(--ui-bg); border-style: dashed; }
 :where(textarea) { min-height: 5.5rem; resize: vertical; }
+/* One line tall in every engine, the padding and border included: Firefox sets a text input's line
+   to at least its font's normal height, so an input outgrew a select beside it. */
+:where(input:not([type="checkbox"], [type="radio"], [type="range"], [type="color"], [type="file"], [type="submit"], [type="reset"], [type="button"], [type="image"]), select) {
+  height: calc(1.3em + 1.1rem + 2px);
+}
 :where(select) {
   appearance: none;
   padding-right: 2rem;
