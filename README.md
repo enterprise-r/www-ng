@@ -5,7 +5,7 @@ the stricter public-repository rule at `r/docs/system/git.md`. Internal
 details are referenced only as R-Sys paths, never as private URLs and
 never by copying their contents.
 
-The Enterprise-R website. Built with [Astro](https://astro.build), plain HTML/CSS, no frameworks.
+The enterprise-R website. Built with [Astro](https://astro.build), plain HTML/CSS, no frameworks.
 
 Sources for the site live at `r/projects/foundation`. Brand files are branding v1.2.1, copied unedited from its release zip by `scripts/vendor-branding.sh`, which maps each to its place in the site and checks it by `vendor/MANIFEST`.
 
