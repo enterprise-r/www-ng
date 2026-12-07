@@ -10,7 +10,7 @@ import "../styles/footer.css";
 import Footer from "../components/Footer.astro";
 import enterprsr from "../styles/fonts/woff2/Enterprsr-Regular.woff2?url";
 import palette from "../styles/palette.json";
-import { siteNoindex } from "../site";
+import { buildStamp, siteNoindex } from "../site";
 import { feed } from "../blog";
 
 interface Props {
@@ -119,5 +119,6 @@ const themeColor = palette.groups.flatMap((g) => g.colours).find((c) => c.var ==
     import "../scripts/bar.js";
   </script>
   <slot name="scripts" />
+  <Fragment set:html={`<!-- ${buildStamp} -->`} />
 </body>
 </html>
