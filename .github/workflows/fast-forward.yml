@@ -23,13 +23,11 @@ jobs:
       actions: write
     steps:
       # A push with GITHUB_TOKEN starts no push workflow, but a dispatch does.
-      # Deploy and Promote each skip a branch that is not theirs.
-      - name: Deploy and promote the landed branch
+      # Deploy skips a branch other than main. Landing never promotes.
+      - name: Deploy the landed branch
         env:
           GH_TOKEN: ${{ github.token }}
           PR: ${{ github.event.issue.number }}
         run: |
           base=$(gh pr view "$PR" --repo "$GITHUB_REPOSITORY" --json baseRefName -q .baseRefName)
-          for w in deploy.yml promote.yml; do
-            gh workflow run "$w" --repo "$GITHUB_REPOSITORY" --ref "$base"
-          done
+          gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref "$base"

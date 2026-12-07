@@ -38,8 +38,8 @@ A new page is a file in `src/pages/` that uses the `Base` layout. About imports
 ## Sites
 
 This repository is the code for the company site. The staging preview is
-`https://ng.enterprise-r.com/`, deployed from `www`. Production is the server
-`https://www.enterprise-r.com/`.
+`https://ng.enterprise-r.com/`, deployed from `main`. Production is the server
+`https://www.enterprise-r.com/`, promoted from `main` by `scripts/promote.sh`.
 
 How the sites are operated, including promotion and deploy variables, is in
 `r/sys/github/repositories/www-ng.md`.
@@ -48,10 +48,9 @@ Company links in the content (QR, footer, contact) stay `www.enterprise-r.com` o
 
 ## Deploy
 
-A push or a `/ff` land to the branch in `DEPLOY_BRANCH` runs `.github/workflows/deploy.yml`,
-which builds the site and publishes it to GitHub Pages in about a minute. Files can be edited
-on github.com. A CI build without `SITE_URL` fails. Settings → Pages → Source must be **GitHub
-Actions**.
+A push or a `/ff` land to `main` runs `.github/workflows/deploy.yml`, which builds the site and
+publishes it to GitHub Pages in about a minute. Files can be edited on github.com. A CI build
+without `SITE_URL` fails. Settings → Pages → Source must be **GitHub Actions**.
 
 ## Local (optional, Node 24)
 

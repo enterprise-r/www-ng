@@ -1,11 +1,13 @@
 name: Promote
 
-# Fast-forwards main to the repository in PROMOTE_TO. Unset, as on production, it does nothing.
+# Fast-forwards main of the repository in PROMOTE_TO to a commit of main, once the production
+# environment approves. Unset, as on production, it does nothing.
 on:
-  push:
-    branches: [main]
-  # Fast-forward dispatches it after a land.
   workflow_dispatch:
+    inputs:
+      commit:
+        description: Commit of main to promote, by default its tip
+        required: false
 
 permissions:
   contents: read
@@ -16,20 +18,22 @@ concurrency:
 
 jobs:
   promote:
-    if: vars.PROMOTE_TO != '' && github.ref_name == 'main'
+    if: vars.PROMOTE_TO != ''
     runs-on: ubuntu-latest
+    environment: production
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: main
           fetch-depth: 0
           persist-credentials: false
-      # A plain push is refused unless it fast-forwards. Nothing here forces.
       - env:
           PROMOTE_TO: ${{ vars.PROMOTE_TO }}
           PROMOTE_TOKEN: ${{ secrets.PROMOTE_TOKEN }}
+          COMMIT: ${{ inputs.commit }}
         run: |
+          url="https://github.com/$PROMOTE_TO.git"
           auth=$(printf 'x-access-token:%s' "$PROMOTE_TOKEN" | base64 -w0)
           echo "::add-mask::$auth"
-          git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" \
-            push "https://github.com/$PROMOTE_TO.git" HEAD:refs/heads/main
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0="http.$url.extraheader"
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $auth"
+          scripts/promote.sh "$url" "$COMMIT"

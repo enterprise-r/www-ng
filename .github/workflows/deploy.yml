@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [main, www]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -16,8 +16,7 @@ concurrency:
 
 jobs:
   build:
-    # Each repository deploys one branch (repository variable DEPLOY_BRANCH).
-    if: github.ref_name == vars.DEPLOY_BRANCH
+    if: github.ref_name == 'main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7

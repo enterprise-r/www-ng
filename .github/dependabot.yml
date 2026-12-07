@@ -4,7 +4,6 @@ updates:
     directory: /
     schedule:
       interval: monthly
-    target-branch: www
     groups:
       npm:
         patterns: ["*"]
