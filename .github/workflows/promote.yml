@@ -27,13 +27,11 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - env:
-          PROMOTE_TO: ${{ vars.PROMOTE_TO }}
           PROMOTE_TOKEN: ${{ secrets.PROMOTE_TOKEN }}
           COMMIT: ${{ inputs.commit }}
         run: |
-          url="https://github.com/$PROMOTE_TO.git"
           auth=$(printf 'x-access-token:%s' "$PROMOTE_TOKEN" | base64 -w0)
           echo "::add-mask::$auth"
-          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0="http.$url.extraheader"
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
           export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $auth"
-          scripts/promote.sh "$url" "$COMMIT"
+          scripts/promote.sh "$COMMIT"
