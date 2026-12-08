@@ -39,7 +39,7 @@ A new page is a file in `src/pages/` that uses the `Base` layout. About imports
 ## Sites
 
 This repository is the code for the company site. The staging preview is
-`https://ng.enterprise-r.com/`, deployed from `main`. Production is the server
+`https://ng.enterprise-r.com/`, deployed from any branch. Production is the server
 `https://www.enterprise-r.com/`, promoted from `main` by `scripts/promote.sh`.
 
 How the sites are operated, including promotion and deploy variables, is in
@@ -49,8 +49,9 @@ Company links in the content (QR, footer, contact) stay `www.enterprise-r.com` o
 
 ## Deploy
 
-A push or a `/ff` land to `main` runs `.github/workflows/deploy.yml`, which builds the site and
-publishes it to GitHub Pages in about a minute. Files can be edited on github.com. A CI build
+A push to any branch but Dependabot's, a `/ff` land included, runs
+`.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages in about
+a minute. The preview shows the last push. Files can be edited on github.com. A CI build
 without `SITE_URL` fails. Settings → Pages → Source must be **GitHub Actions**.
 
 ## Local (optional, Node 24)
