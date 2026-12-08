@@ -6,6 +6,12 @@ export const feed = {
 
 export const posts = [
   {
+    title: "Sitting at the 3top",
+    slug: "sitting-at-the-3top",
+    date: new Date("2026-12-08T00:00:00Z"),
+    description: "3top, how we look at the enterprise-R tree: in 2D, in 3D and in git review.",
+  },
+  {
     title: "R-log issue one 202611.24",
     slug: "r-log-issue-one-202611-24",
     date: new Date("2026-11-24T00:00:00Z"),

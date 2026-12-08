@@ -1,0 +1,62 @@
+---
+// Image viewer for the links marked data-lightbox="<group>" on the page. Each link points at
+// the full WebP and carries data-avif; its image's alt is the caption. The arrows step
+// through the link's group. Without the script, the link opens the image.
+import "../styles/lightbox.css";
+---
+<dialog class="lightbox" closedby="any" aria-label="Image viewer">
+  <picture>
+    <source type="image/avif">
+    <img alt="">
+  </picture>
+  <div class="lightbox-bar">
+    <p class="lightbox-caption"></p>
+    <div class="lightbox-nav">
+      <button type="button" class="r-btn" data-step="-1" aria-label="Previous image">Prev</button>
+      <span class="lightbox-count"></span>
+      <button type="button" class="r-btn" data-step="1" aria-label="Next image">Next</button>
+    </div>
+    <form method="dialog"><button class="r-btn r-cancel">Close</button></form>
+  </div>
+</dialog>
+
+<script>
+  const dialog = document.querySelector<HTMLDialogElement>("dialog.lightbox")!;
+  const source = dialog.querySelector("source")!;
+  const img = dialog.querySelector("img")!;
+  const caption = dialog.querySelector(".lightbox-caption")!;
+  const nav = dialog.querySelector<HTMLElement>(".lightbox-nav")!;
+  const count = dialog.querySelector(".lightbox-count")!;
+  let group: HTMLAnchorElement[] = [];
+  let at = 0;
+
+  function show(i: number) {
+    at = (i + group.length) % group.length;
+    const link = group[at];
+    source.srcset = link.dataset.avif!;
+    img.src = link.href;
+    img.alt = link.querySelector("img")!.alt;
+    caption.textContent = img.alt;
+    count.textContent = `${at + 1} / ${group.length}`;
+  }
+
+  for (const link of document.querySelectorAll<HTMLAnchorElement>("a[data-lightbox]")) {
+    link.addEventListener("click", (e) => {
+      e.preventDefault();
+      group = [...document.querySelectorAll<HTMLAnchorElement>(`a[data-lightbox="${link.dataset.lightbox}"]`)];
+      nav.hidden = group.length < 2;
+      show(group.indexOf(link));
+      dialog.showModal();
+    });
+  }
+
+  for (const button of dialog.querySelectorAll<HTMLButtonElement>("[data-step]")) {
+    button.addEventListener("click", () => show(at + Number(button.dataset.step)));
+  }
+
+  dialog.addEventListener("keydown", (e) => {
+    if (nav.hidden) return;
+    if (e.key === "ArrowLeft") show(at - 1);
+    if (e.key === "ArrowRight") show(at + 1);
+  });
+</script>

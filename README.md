@@ -26,6 +26,7 @@ Enter, then `demo@ra.hq`.
 | Shared head, title bar and navigation     | `src/layouts/Base.astro`                                                                                                                                           |
 | Social links                              | the `social` list in `src/components/Footer.astro`                                                                                                                 |
 | Showcase sections and tutorial notes      | `src/components/showcase/`, one component per section, put in order by `src/pages/showcase.astro`                                                                  |
+| Blog posts                                | `src/blog.ts` lists them, one page each in `src/pages/blog/`, images in `public/blog/<slug>/`. `src/components/Lightbox.astro` opens a post's images one by one    |
 | Home terminal                             | `src/components/HomeWait.astro` and `src/styles/home.css`                                                                                                          |
 | Page not found                            | `src/pages/404.astro` and `src/components/NotFound.astro`. The look is `src/styles/home.css`                                                                       |
 | Search engines                            | `src/pages/robots.txt.ts`, and the indexed pages in `src/pages/sitemap.xml.ts`                                                                                     |

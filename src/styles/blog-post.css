@@ -1,0 +1,51 @@
+/* A blog post with text and images, in the doc column. Thumbnails sit in a grid as wide as the
+   column. A wide figure steps out of the column, up to --post-wide, and keeps its caption in
+   the doc measure. On a narrow screen it is as wide as the column. */
+:root {
+  --post-wide: max(100%, min(1400px, 100vw - 4rem));
+}
+
+.post-thumbs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin: 0.5rem 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.post-thumbs a,
+.post-wide a {
+  display: block;
+  cursor: zoom-in;
+}
+
+.post-thumbs img,
+.post-wide img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--ui-border);
+  transition: border-color 0.15s;
+}
+
+.post-thumbs a:hover img,
+.post-wide a:hover img {
+  border-color: var(--ui-border-active);
+}
+
+.post-thumbs a:focus-visible,
+.post-wide a:focus-visible {
+  outline: 2px solid var(--r-focus);
+  outline-offset: 3px;
+}
+
+.post-wide {
+  width: var(--post-wide);
+  margin: 1.5rem calc((100% - var(--post-wide)) / 2) 2rem;
+}
+
+.post-wide figcaption {
+  margin: 0.6rem auto 0;
+  color: var(--r-text-small);
+}

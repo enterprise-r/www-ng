@@ -1,0 +1,98 @@
+---
+import { postBySlug, postHref } from "../../blog";
+const post = postBySlug("sitting-at-the-3top");
+const page = {
+  title: `${post.title} · enterprise-R`,
+  description: post.description,
+};
+const dir = `/blog/${post.slug}`;
+
+// Views of the tree: thumbnails, opened one by one.
+const trees = [
+  { name: "layers-3d", alt: "The tree in 3D, fanning out from the root in layers" },
+  { name: "bloom-3d", alt: "The tree in 3D, blooming from the root" },
+  { name: "clusters-3d", alt: "The tree in 3D, each repository a cluster" },
+  { name: "star-3d", alt: "The tree in 3D, spread as a star" },
+  { name: "cloud-3d", alt: "The tree in 3D, a cloud of documents and links" },
+  { name: "drift-3d", alt: "The tree in 3D, repositories drifting apart" },
+  { name: "rings-2d", alt: "The tree in 2D, each repository a sector of the ring" },
+  { name: "tree-2d", alt: "The tree in 2D, freeform, without the directory structure" },
+  { name: "links-2d", alt: "The tree in 2D, pulled together by its references" },
+];
+
+// Git review: large, each with its explainer.
+const reviews = [
+  {
+    name: "review-roster",
+    alt: "Git review of a workline over the tree on main",
+    text: "A workline in review. Green is what it adds and red what it removes, drawn over the tree as it stands on main. On the left, every repository it touches, and the files it changes most.",
+  },
+  {
+    name: "review-detail",
+    alt: "A changed document opened in git review",
+    text: "Pick a node and it opens: how it changed over main, its measures, the documents that point at it, and its diff one click away.",
+  },
+  {
+    name: "review-stations",
+    alt: "A workline across twelve repositories, landing",
+    text: "One workline across twelve repositories, ready to land. The terminal under the page runs the step: close, and it lands everywhere at once.",
+  },
+  {
+    name: "review-colors",
+    alt: "A workline across twenty repositories, ready for review",
+    text: "Twenty repositories, one change. That is not the norm: a workline touches a few repositories, but now and then a chore goes wide. Every pull request is open and marked ready for review from the same window.",
+  },
+  {
+    name: "news",
+    alt: "News: what landed, repository by repository",
+    text: "News and Worklog. News is what the tree did today, repository by repository; Worklog is what each workline carries over main. Each line links to its commit on GitHub.",
+  },
+];
+
+import Base from "../../layouts/Base.astro";
+import Lightbox from "../../components/Lightbox.astro";
+import "../../styles/theme/doc.css";
+import "../../styles/blog-post.css";
+---
+<Base title={page.title} description={page.description} trail={[{ href: postHref(post), label: post.title }]}>
+  <main class="r-column">
+    <div class="r-doc">
+      <h1>{post.title}</h1>
+      <p>enterprise-R runs on a tree: every rule, skill, project and bot is a document in git, spread over two dozen repositories. 3top is how we look at it.</p>
+      <h2>The tree</h2>
+      <p>About a thousand documents, each one a node and each reference a link. Shape tells the kind, colour the repository, size the measure you choose. Fly through it in 3D, or read it flat in 2D.</p>
+    </div>
+    <ul class="post-thumbs">
+      {trees.map((t) => (
+        <li>
+          <a href={`${dir}/${t.name}.webp`} data-avif={`${dir}/${t.name}.avif`} data-lightbox="trees">
+            <picture>
+              <source srcset={`${dir}/${t.name}-thumb.avif`} type="image/avif">
+              <img src={`${dir}/${t.name}-thumb.webp`} width="600" height="400" alt={t.alt} loading="lazy" decoding="async">
+            </picture>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <div class="r-doc">
+      <h2>Git review</h2>
+      <p>A workline is one change across many repositories at once. Before it lands, 3top draws it over the tree as it stands on main. The reviewer sees the shape of the change before reading the diff.</p>
+    </div>
+    {reviews.map((r) => (
+      <figure class="post-wide">
+        <a href={`${dir}/${r.name}.webp`} data-avif={`${dir}/${r.name}.avif`} data-lightbox={r.name}>
+          <picture>
+            <source srcset={`${dir}/${r.name}.avif`} type="image/avif">
+            <img src={`${dir}/${r.name}.webp`} width="2560" height="1440" alt={r.alt} loading="lazy" decoding="async">
+          </picture>
+        </a>
+        <figcaption class="r-doc">{r.text}</figcaption>
+      </figure>
+    ))}
+    <div class="r-doc">
+      <p>3top is internal, for now. There is much more to it than we showed today.</p>
+      <p>This tree is young, and growing.</p>
+    </div>
+    <Lightbox />
+  </main>
+</Base>
