@@ -49,7 +49,7 @@ Company links in the content (QR, footer, contact) stay `www.enterprise-r.com` o
 
 ## Deploy
 
-A push to any branch but Dependabot's, a `/ff` land included, runs
+A push to `main` or to a branch starting with `www`, a `/ff` land included, runs
 `.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages in about
 a minute. The preview shows the last push. Files can be edited on github.com. A CI build
 without `SITE_URL` fails. Settings → Pages → Source must be **GitHub Actions**.

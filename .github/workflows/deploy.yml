@@ -1,9 +1,9 @@
 name: Deploy to GitHub Pages
 
-# Every branch deploys the preview, the last push wins. Dependabot's runs cannot deploy.
+# main and the www worklines deploy the preview, the last push wins. www-prod deploys main.
 on:
   push:
-    branches-ignore: ["dependabot/**"]
+    branches: [main, "www*"]
   workflow_dispatch:
 
 permissions:
