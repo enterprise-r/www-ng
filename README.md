@@ -1,8 +1,8 @@
 # www.enterprise-r.com
 
 This repository is public. Anyone working here, human or bot, follows the stricter
-public-repository rule at `r/docs/system/git.md`. Internal details are referenced only as R-Sys
-paths, never as private URLs and never by copying their contents.
+public-repository rule at `r/docs/system/git.md`. Internal details are referenced only as
+r-tree paths, never as private URLs and never by copying their contents.
 
 The enterprise-R website. Built with [Astro](https://astro.build), plain HTML/CSS, no
 frameworks.
@@ -39,11 +39,8 @@ A new page is a file in `src/pages/` that uses the `Base` layout. About imports
 ## Sites
 
 This repository is the code for the company site. The staging preview is
-`https://ng.enterprise-r.com/`, deployed from `main` or a `www*` branch. Production is the
-server `https://www.enterprise-r.com/`, promoted from `main` by `scripts/promote.sh`.
-
-How the sites are operated, including promotion and deploy variables, is in
-`r/sys/github/repositories/www-ng.md`.
+`https://ng.enterprise-r.com/` and production is `https://www.enterprise-r.com/`. How they are
+deployed and promoted, with their variables, is in `r/sys/github/repositories/www-ng.md`.
 
 Company links in the content (QR, footer, contact) stay `www.enterprise-r.com` on both sites.
 
