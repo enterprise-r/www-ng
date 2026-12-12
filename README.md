@@ -39,8 +39,8 @@ A new page is a file in `src/pages/` that uses the `Base` layout. About imports
 ## Sites
 
 This repository is the code for the company site. The staging preview is
-`https://ng.enterprise-r.com/`, deployed from any branch. Production is the server
-`https://www.enterprise-r.com/`, promoted from `main` by `scripts/promote.sh`.
+`https://ng.enterprise-r.com/`, deployed from `main` or a `www*` branch. Production is the
+server `https://www.enterprise-r.com/`, promoted from `main` by `scripts/promote.sh`.
 
 How the sites are operated, including promotion and deploy variables, is in
 `r/sys/github/repositories/www-ng.md`.
