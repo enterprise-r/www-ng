@@ -127,14 +127,14 @@ def status_lines(frame: dict) -> tuple[str, str]:
 
 
 def clock(hhmmss: str, date: str) -> str:
-    return f'''
+    return f"""
   <g id="frame-clock">
     <rect x="1036" y="16" width="376" height="44" rx="4" fill="#050308" stroke="#77AF8A"/>
     <text class="mono" x="1052" y="46" fill="#9ADD6D" font-size="22">{hhmmss}</text>
     <text class="mono" x="1196" y="45" fill="#77AF8A" font-size="13">CET</text>
     <text class="mono" x="1252" y="45" fill="#B6C1CC" font-size="13">{date}</text>
   </g>
-'''
+"""
 
 
 def render_svg(frame: dict) -> str:
@@ -176,6 +176,7 @@ def render_svg(frame: dict) -> str:
 # todo | active | done
 BASE = {k: "todo" for k in LABELS}
 
+
 def cards(**kw) -> dict:
     d = dict(BASE)
     d.update(kw)
@@ -184,126 +185,264 @@ def cards(**kw) -> dict:
 
 FRAMES = [
     dict(
-        n="01", clock="02:26:44", date="2026-11-24",
-        cards=cards(), promote=False,
+        n="01",
+        clock="02:26:44",
+        date="2026-11-24",
+        cards=cards(),
+        promote=False,
         head1="r-arch#61 open, Todo.",
         head2="0 of 6 sub-issues done.",
-        prompt="At 02:26 the workline is armed. r-arch#61 and the six sub-issues are filed, assigned, and on the board as Todo.",
+        prompt=(
+            "At 02:26 the workline is armed. r-arch#61 and the six sub-issues are filed, "
+            "assigned, and on the board as Todo."
+        ),
     ),
     dict(
-        n="02", clock="09:57:17", date="2026-11-24",
-        cards=cards(web="active"), promote=False,
+        n="02",
+        clock="09:57:17",
+        date="2026-11-24",
+        cards=cards(web="active"),
+        promote=False,
         head1="r-arch#61 open, Todo.",
         head2="website#59 is In progress. 0 of 6 done.",
         prompt="At 09:57 website#59 goes In progress. Pull request www-prod#60 is open.",
     ),
     dict(
-        n="03", clock="10:00:16", date="2026-11-24",
-        cards=cards(web="done"), promote=False,
+        n="03",
+        clock="10:00:16",
+        date="2026-11-24",
+        cards=cards(web="done"),
+        promote=False,
         head1="r-arch#61 open, Todo.",
         head2="1 of 6 sub-issues done.",
-        prompt="At 10:00 www-prod#60 merges to main and website#59 closes. The env-driven site is on production.",
+        prompt=(
+            "At 10:00 www-prod#60 merges to main and website#59 closes. "
+            "The env-driven site is on production."
+        ),
     ),
     dict(
-        n="04", clock="10:03:10", date="2026-11-24",
-        cards=cards(web="done", parent="active"), promote=False,
+        n="04",
+        clock="10:03:10",
+        date="2026-11-24",
+        cards=cards(web="done", parent="active"),
+        promote=False,
         head1="r-arch#61 open, In progress.",
         head2="1 of 6 sub-issues done.",
         prompt="At 10:03 the parent issue goes In progress.",
     ),
     dict(
-        n="05", clock="10:05:49", date="2026-11-24",
-        cards=cards(web="done", parent="active", docs26="active"), promote=False,
+        n="05",
+        clock="10:05:49",
+        date="2026-11-24",
+        cards=cards(web="done", parent="active", docs26="active"),
+        promote=False,
         head1="r-arch#61 open, In progress.",
         head2="1 of 6 sub-issues done.",
         prompt="At 10:05 docs#26 goes In progress. Pull request docs#28 is open.",
     ),
     dict(
-        n="06", clock="10:05:50", date="2026-11-24",
-        cards=cards(web="done", parent="active", docs26="active", rmedia="active"), promote=False,
+        n="06",
+        clock="10:05:50",
+        date="2026-11-24",
+        cards=cards(web="done", parent="active", docs26="active", rmedia="active"),
+        promote=False,
         head1="r-arch#61 open, In progress.",
         head2="1 of 6 sub-issues done.",
         prompt="One second later r-media#3 goes In progress. Pull request r-media#4 is open.",
     ),
     dict(
-        n="07", clock="10:06:50", date="2026-11-24",
-        cards=cards(web="done", parent="active", docs26="active", rmedia="active", r38="active"),
+        n="07",
+        clock="10:06:50",
+        date="2026-11-24",
+        cards=cards(
+            web="done", parent="active", docs26="active", rmedia="active", r38="active"
+        ),
         promote=False,
         head1="r-arch#61 open, In progress.",
         head2="1 of 6 sub-issues done.",
         prompt="At 10:06 r#38 goes In progress. Pull request r#39 is open.",
     ),
     dict(
-        n="08", clock="10:37:49", date="2026-11-24",
-        cards=cards(web="done", parent="active", docs26="active", rmedia="active", r38="active", sys="active"),
+        n="08",
+        clock="10:37:49",
+        date="2026-11-24",
+        cards=cards(
+            web="done",
+            parent="active",
+            docs26="active",
+            rmedia="active",
+            r38="active",
+            sys="active",
+        ),
         promote=False,
         head1="r-arch#61 open, In progress.",
         head2="1 of 6 sub-issues done.",
-        prompt="At 10:37 sys-github#28 goes In progress. The rename and the www-ng record are on sys-github#29.",
+        prompt=(
+            "At 10:37 sys-github#28 goes In progress. "
+            "The rename and the www-ng record are on sys-github#29."
+        ),
     ),
     dict(
-        n="09", clock="10:49:34", date="2026-11-24",
-        cards=cards(web="done", parent="active", docs26="active", rmedia="active", r38="active", sys="active"),
+        n="09",
+        clock="10:49:34",
+        date="2026-11-24",
+        cards=cards(
+            web="done",
+            parent="active",
+            docs26="active",
+            rmedia="active",
+            r38="active",
+            sys="active",
+        ),
         promote=True,
         head1="r-arch#61 open, In progress.",
         head2="First promote has landed. 1 of 6 done.",
-        prompt="At 10:49 www-ng#1 merges into ng. The first promote fast-forwards production, and www deploys. No issue closes for this.",
+        prompt=(
+            "At 10:49 www-ng#1 merges into ng. The first promote fast-forwards production, "
+            "and www deploys. No issue closes for this."
+        ),
     ),
     dict(
-        n="10", clock="11:12:44", date="2026-11-24",
-        cards=cards(web="done", parent="active", docs26="active", rmedia="active", r38="active", sys="active", docs27="active", founder="done"),
+        n="10",
+        clock="11:12:44",
+        date="2026-11-24",
+        cards=cards(
+            web="done",
+            parent="active",
+            docs26="active",
+            rmedia="active",
+            r38="active",
+            sys="active",
+            docs27="active",
+            founder="done",
+        ),
         promote=True,
         head1="r-arch#61 open, In progress.",
         head2="docs#27 is In progress. 1 of 6 done.",
-        prompt="At 11:12 docs#27 goes In progress. The ng DNS row is on the branch. PROMOTE_TOKEN is already stored on www-ng.",
+        prompt=(
+            "At 11:12 docs#27 goes In progress. The ng DNS row is on the branch. "
+            "PROMOTE_TOKEN is already stored on www-ng."
+        ),
     ),
     dict(
-        n="11", clock="11:36:19", date="2026-11-24",
-        cards=cards(web="done", parent="active", docs26="active", rmedia="active", r38="done", sys="active", docs27="active", founder="done"),
+        n="11",
+        clock="11:36:19",
+        date="2026-11-24",
+        cards=cards(
+            web="done",
+            parent="active",
+            docs26="active",
+            rmedia="active",
+            r38="done",
+            sys="active",
+            docs27="active",
+            founder="done",
+        ),
         promote=True,
         head1="r-arch#61 open, In progress.",
         head2="2 of 6 sub-issues done.",
         prompt="At 11:36:19 r#39 merges to main and r#38 is Done. The mounts are on main.",
     ),
     dict(
-        n="12", clock="11:36:20", date="2026-11-24",
-        cards=cards(web="done", parent="active", docs26="done", rmedia="active", r38="done", sys="active", docs27="active", founder="done"),
+        n="12",
+        clock="11:36:20",
+        date="2026-11-24",
+        cards=cards(
+            web="done",
+            parent="active",
+            docs26="done",
+            rmedia="active",
+            r38="done",
+            sys="active",
+            docs27="active",
+            founder="done",
+        ),
         promote=True,
         head1="r-arch#61 open, In progress.",
         head2="3 of 6 sub-issues done.",
         prompt="At 11:36:20 docs#28 merges and docs#26 is Done.",
     ),
     dict(
-        n="13", clock="11:36:22", date="2026-11-24",
-        cards=cards(web="done", parent="active", docs26="done", rmedia="active", r38="done", sys="active", docs27="done", founder="done"),
+        n="13",
+        clock="11:36:22",
+        date="2026-11-24",
+        cards=cards(
+            web="done",
+            parent="active",
+            docs26="done",
+            rmedia="active",
+            r38="done",
+            sys="active",
+            docs27="done",
+            founder="done",
+        ),
         promote=True,
         head1="r-arch#61 open, In progress.",
         head2="4 of 6 sub-issues done.",
         prompt="At 11:36:22 docs#27 closes on that same merge. The ng DNS record is on main.",
     ),
     dict(
-        n="14", clock="11:36:30", date="2026-11-24",
-        cards=cards(web="done", parent="active", docs26="done", rmedia="active", r38="done", sys="done", docs27="done", founder="done"),
+        n="14",
+        clock="11:36:30",
+        date="2026-11-24",
+        cards=cards(
+            web="done",
+            parent="active",
+            docs26="done",
+            rmedia="active",
+            r38="done",
+            sys="done",
+            docs27="done",
+            founder="done",
+        ),
         promote=True,
         head1="r-arch#61 open, In progress.",
         head2="5 of 6 sub-issues done.",
         prompt="At 11:36:30 sys-github#29 merges and sys-github#28 closes.",
     ),
     dict(
-        n="15", clock="11:36:38", date="2026-11-24",
-        cards=cards(web="done", parent="active", docs26="done", rmedia="done", r38="done", sys="done", docs27="done", founder="done"),
+        n="15",
+        clock="11:36:38",
+        date="2026-11-24",
+        cards=cards(
+            web="done",
+            parent="active",
+            docs26="done",
+            rmedia="done",
+            r38="done",
+            sys="done",
+            docs27="done",
+            founder="done",
+        ),
         promote=True,
         head1="r-arch#61 open, In progress.",
         head2="6 of 6 sub-issues done.",
-        prompt="At 11:36:38 r-media#4 merges and r-media#3 closes. bots#16 has landed too. Every sub-issue is Done. The parent is still open.",
+        prompt=(
+            "At 11:36:38 r-media#4 merges and r-media#3 closes. bots#16 has landed too. "
+            "Every sub-issue is Done. The parent is still open."
+        ),
     ),
     dict(
-        n="16", clock="11:49:45", date="2026-11-24",
-        cards=cards(parent="done", web="done", docs26="done", rmedia="done", r38="done", sys="done", docs27="done", founder="done"),
+        n="16",
+        clock="11:49:45",
+        date="2026-11-24",
+        cards=cards(
+            parent="done",
+            web="done",
+            docs26="done",
+            rmedia="done",
+            r38="done",
+            sys="done",
+            docs27="done",
+            founder="done",
+        ),
         promote=True,
         head1="r-arch#61 closed, Done.",
         head2="6 of 6 done. ng HTTPS still pending.",
-        prompt="At 11:49 the parent closes. www answers over HTTPS and the apex redirects to it. ng answers over HTTP. The ng certificate is still pending, and mysys will poll.",
+        prompt=(
+            "At 11:49 the parent closes. www answers over HTTPS and the apex redirects to it. "
+            "ng answers over HTTP. The ng certificate is still pending, and mysys will poll."
+        ),
     ),
 ]
 
@@ -317,15 +456,15 @@ def main() -> None:
         png_path = OUT / f"{stem}.png"
         txt_path = OUT / f"{stem}.txt"
         svg_path.write_text(svg)
-        txt_path.write_text(
-            f"{frame['date']} {frame['clock']} CET\n\n{frame['prompt']}\n"
+        txt_path.write_text(f"{frame['date']} {frame['clock']} CET\n\n{frame['prompt']}\n")
+        manifest.append(
+            {
+                "file": png_path.name,
+                "svg": svg_path.name,
+                "time": f"{frame['date']}T{frame['clock']}+01:00",
+                "prompt": frame["prompt"],
+            }
         )
-        manifest.append({
-            "file": png_path.name,
-            "svg": svg_path.name,
-            "time": f"{frame['date']}T{frame['clock']}+01:00",
-            "prompt": frame["prompt"],
-        })
         print("wrote", stem, flush=True)
     (OUT / "frames.json").write_text(json.dumps(manifest, indent=2) + "\n")
     for frame in FRAMES:
@@ -335,9 +474,14 @@ def main() -> None:
         print("render", stem, flush=True)
         subprocess.run(
             [
-                "chromium", "--headless=new", "--disable-gpu", "--hide-scrollbars",
-                "--force-device-scale-factor=1", "--window-size=1440,2244",
-                f"--screenshot={png}", svg,
+                "chromium",
+                "--headless=new",
+                "--disable-gpu",
+                "--hide-scrollbars",
+                "--force-device-scale-factor=1",
+                "--window-size=1440,2244",
+                f"--screenshot={png}",
+                svg,
             ],
             check=True,
         )

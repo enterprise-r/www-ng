@@ -63,7 +63,7 @@ src=$tmp/assets
 python3 -m zipfile -e "$zip" "$src"
 
 rm -f "$here"/src/styles/fonts/woff2/*.woff2 "$here"/public/fonts/OFL-*.txt
-: > "$here/vendor/MANIFEST"
+: >"$here/vendor/MANIFEST"
 while read -r from to; do
   [ -n "$from" ] || continue
   paths=$(cd "$src" && ls $from)
@@ -71,10 +71,12 @@ while read -r from to; do
     dest=$to
     [ "${to%/}" = "$to" ] || dest=$to$(basename "$path")
     line=$(awk -v p="$path" '$2 == p' "$src/MANIFEST")
-    [ -n "$line" ] || { echo "$path missing from MANIFEST" >&2; exit 1; }
+    [ -n "$line" ] || {
+      echo "$path missing from MANIFEST" >&2; exit 1
+    }
     cp "$src/$path" "$here/$dest"
-    echo "${line%%  *}  $dest" >> "$here/vendor/MANIFEST"
+    echo "${line%%  *}  $dest" >>"$here/vendor/MANIFEST"
   done
-done <<< "$map"
+done <<<"$map"
 (cd "$here" && sha256sum --quiet --strict -c vendor/MANIFEST)
 echo "Vendor the brand files from $source"
