@@ -18,20 +18,20 @@ Enter, then `demo@ra.hq`.
 
 ## Where things are
 
-| To change…                                | Edit                                                                                                                                                               |
-| ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Page text (title, heading, contact email) | the `page` block at the top of the page in `src/pages/`                                                                                                            |
-| Logo and favicons                         | `public/assets/`. The root breadcrumb shows `logo-wide-black.svg` from 48rem and `logo-compact-black.svg` below                                                    |
-| Styles                                    | `src/styles/`: `palette.css` (colours), `theme/` (Dark-R), `bar.css` (title bar), `footer.css`, `home.css`, `about.css`, `login.css`, `showcase.css` (style guide) |
-| Shared head, title bar and navigation     | `src/layouts/Base.astro`                                                                                                                                           |
-| Social links                              | the `social` list in `src/components/Footer.astro`                                                                                                                 |
-| Showcase sections and tutorial notes      | `src/components/showcase/`, one component per section, put in order by `src/pages/showcase.astro`                                                                  |
-| Blog posts                                | `src/blog.ts` lists them, one page each in `src/pages/blog/`, images in `public/blog/<slug>/`. `src/components/Lightbox.astro` opens a post's images one by one    |
-| Home terminal                             | `src/components/HomeWait.astro` and `src/styles/home.css`                                                                                                          |
-| Page not found                            | `src/pages/404.astro` and `src/components/NotFound.astro`. The look is `src/styles/home.css`                                                                       |
-| Search engines                            | `src/pages/robots.txt.ts`, and the indexed pages in `src/pages/sitemap.xml.ts`                                                                                     |
-| Fonts                                     | `src/styles/fonts/woff2/`. The theme loads them from `../fonts/woff2/`                                                                                             |
-| Custom domain                             | repo Settings → Pages → Custom domain (Pages source is GitHub Actions, so there is no `CNAME` file)                                                                |
+| To change…                                | Edit                                                                                                                                                                                                                                            |
+| ----------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Page text (title, heading, contact email) | the `page` block at the top of the page in `src/pages/`                                                                                                                                                                                         |
+| Logo and favicons                         | `public/assets/`. The root breadcrumb shows `public/assets/logo-wide-black.svg` from 48rem and `public/assets/logo-compact-black.svg` below                                                                                                     |
+| Styles                                    | `src/styles/`: `src/styles/palette.css` (colours), `theme/` (Dark-R), `src/styles/bar.css` (title bar), `src/styles/footer.css`, `src/styles/home.css`, `src/styles/about.css`, `src/styles/login.css`, `src/styles/showcase.css` (style guide) |
+| Shared head, title bar and navigation     | `src/layouts/Base.astro`                                                                                                                                                                                                                        |
+| Social links                              | the `social` list in `src/components/Footer.astro`                                                                                                                                                                                              |
+| Showcase sections and tutorial notes      | `src/components/showcase/`, one component per section, put in order by `src/pages/showcase.astro`                                                                                                                                               |
+| Blog posts                                | `src/blog.ts` lists them, one page each in `src/pages/blog/`, images in `public/blog/<slug>/`. `src/components/Lightbox.astro` opens a post's images one by one                                                                                 |
+| Home terminal                             | `src/components/HomeWait.astro` and `src/styles/home.css`                                                                                                                                                                                       |
+| Page not found                            | `src/pages/404.astro` and `src/components/NotFound.astro`. The look is `src/styles/home.css`                                                                                                                                                    |
+| Search engines                            | `src/pages/robots.txt.ts`, and the indexed pages in `src/pages/sitemap.xml.ts`                                                                                                                                                                  |
+| Fonts                                     | `src/styles/fonts/woff2/`. The theme loads them from `../fonts/woff2/`                                                                                                                                                                          |
+| Custom domain                             | repo Settings → Pages → Custom domain (Pages source is GitHub Actions, so there is no `CNAME` file)                                                                                                                                             |
 
 A new page is a file in `src/pages/` that uses the `Base` layout. About imports
 `src/styles/about.css`. Login imports `src/styles/login.css`.
@@ -61,19 +61,20 @@ npm run build    # output in dist/; SITE_URL defaults to http://127.0.0.1:4321
 
 ## Pages
 
-The bar is the theme's app bar (`theme/bar.css`): breadcrumbs on the left, links on the right.
-The root crumb is the black logo, as tall as the crumb: wide from 48rem, compact below, on the
-theme's root crumb fill and hover. On Home that crumb is the page heading (`h1`) and does not
-navigate. Breadcrumbs show the active page. A page that also has a nav button leaves the nav
-while you are on it and shows there as the self-link. On Home the right nav is About and Login.
-On About it is Login. On Login it is About.
+The bar is the theme's app bar (`src/styles/theme/bar.css`): breadcrumbs on the left, links on
+the right. The root crumb is the black logo, as tall as the crumb: wide from 48rem, compact
+below, on the theme's root crumb fill and hover. On Home that crumb is the page heading (`h1`)
+and does not navigate. Breadcrumbs show the active page. A page that also has a nav button
+leaves the nav while you are on it and shows there as the self-link. On Home the right nav is
+About and Login. On About it is Login. On Login it is About.
 
-hyper-j is the site wallpaper, set once in `bar.css`. The style guide and the login page keep
-the flat page colour. Home and the 404 each have their own terminal (`HomeWait.astro`,
-`NotFound.astro`). They share the look (`home.css`) and a mote field (`Motes.astro`). The 404
-turns the terminal 45 degrees. About's plates are in `about.css`. About shows the QR code small
-at the bottom left; a click opens it large in a dialog, and a click, Escape or the backdrop
-closes it.
+hyper-j is the site wallpaper, set once in `src/styles/bar.css`. The style guide and the login
+page keep the flat page colour. Home and the 404 each have their own terminal
+(`src/components/HomeWait.astro`, `src/components/NotFound.astro`). They share the look
+(`src/styles/home.css`) and a mote field (`src/components/Motes.astro`). The 404 turns the
+terminal 45 degrees. About's plates are in `src/styles/about.css`. About shows the QR code
+small at the bottom left; a click opens it large in a dialog, and a click, Escape or the
+backdrop closes it.
 
 The footer is a slim stripe: LinkedIn, X and GitHub, inline paths from Simple Icons (CC0). On a
 short page it sits at the bottom of the window. On the wallpaper the stripe is open and the
