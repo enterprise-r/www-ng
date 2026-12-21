@@ -1,9 +1,5 @@
 # www.enterprise-r.com
 
-This repository is public. Anyone working here, human or bot, follows the stricter
-public-repository rule at `r/docs/system/git.md`. Internal details are referenced only as
-r-tree paths, never as private URLs and never by copying their contents.
-
 The enterprise-R website. Built with [Astro](https://astro.build), plain HTML/CSS, no
 frameworks.
 
@@ -79,3 +75,9 @@ backdrop closes it.
 The footer is a slim stripe: LinkedIn, X and GitHub, inline paths from Simple Icons (CC0). On a
 short page it sits at the bottom of the window. On the wallpaper the stripe is open and the
 icons switch to Foreground, so they stay legible on the page behind the stripe.
+
+## Notice for enterprise-R members and bots
+
+This repository is public. Anyone working here follows the stricter public-repository rule at
+`r/docs/system/git.md`. Internal details are referenced only as R-Sys paths, never as private
+URLs and never by copying their contents.
