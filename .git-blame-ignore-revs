@@ -4,3 +4,5 @@
 c24d2f73ed9bb9cf8da7de077b3005a814718186
 # Format existing shell and Python files
 5f93dc1e6f0a7d0fd6daf1cfc75633b4b65db26f
+# Format web files with Biome and Prettier
+d58c1e51a9853b3b1fb2e7d51b094500a643f6d7
