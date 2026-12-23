@@ -572,6 +572,9 @@
   width: 2rem;
   height: auto;
 }
+.wk-unit {
+  white-space: nowrap;
+}
 .wk-hint {
   color: var(--r-text-dim);
 }
