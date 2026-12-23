@@ -337,7 +337,7 @@
   z-index: 5;
   display: flex;
   flex-direction: column;
-  min-width: 16rem;
+  width: max-content;
   max-height: 70vh;
   padding: 0.35rem;
   overflow: auto;
@@ -353,8 +353,8 @@
   display: flex;
   align-items: center;
   gap: 0.6rem;
-  padding: 0.35rem 0.6rem 0.45rem;
-  font: 600 0.9rem var(--r-font-ui);
+  padding: 0.25rem 0.6rem 0.35rem;
+  font: 600 0.85rem var(--r-font-ui);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   text-align: left;
@@ -429,6 +429,10 @@
   .wk-bar {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.4rem;
+  }
+  .wk-menu {
+    left: auto;
+    right: 0;
   }
   .wk-slide p,
   .wk-slide li {
