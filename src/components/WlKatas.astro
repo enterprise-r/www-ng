@@ -381,10 +381,18 @@ import "../styles/wl-katas.css";
     showBranches(s);
   }
 
-  function go(k: number, i: number) {
-    stopTyping();
+  // The address follows the replay as #<kata>.<step>, both from 1; #<N+1> is the outro and
+  // the intro has none.
+  function place(k: number, i: number) {
     kata = k;
     step = i;
+    const hash = k < 0 ? "" : k >= N ? `#${N + 1}` : `#${k + 1}${i < 0 ? "" : `.${i + 1}`}`;
+    if (hash !== location.hash) history.replaceState(history.state, "", hash || location.pathname + location.search);
+  }
+
+  function go(k: number, i: number) {
+    stopTyping();
+    place(k, i);
     render(true);
     showTerms(kata, step);
   }
@@ -417,8 +425,7 @@ import "../styles/wl-katas.css";
       return;
     }
     const st = R.katas[k].steps[i];
-    kata = k;
-    step = i;
+    place(k, i);
     const done = () => {
       render(true);
       showTerms(kata, step);
@@ -543,8 +550,15 @@ import "../styles/wl-katas.css";
     if (ev.key === "ArrowLeft") root.querySelector<HTMLButtonElement>("[data-act=prev]")!.click();
   });
 
-  // #<kata>.<step>, both from 1, opens there; #0 is the intro and #<N+1> the outro.
-  const at = location.hash.match(/^#(\d+)(?:\.(\d+))?$/);
-  const k = at ? Math.min(+at[1], N + 1) - 1 : -1;
-  go(k, k >= 0 && k < N && at?.[2] ? Math.min(+at[2], R.katas[k].steps.length) - 1 : -1);
+  // An address #<kata>.<step> opens there, #0 the intro; any other is left to the page.
+  function openAt(hash: string) {
+    const at = hash.match(/^#(\d+)(?:\.(\d+))?$/);
+    if (!at && hash) return false;
+    const k = at ? Math.min(+at[1], N + 1) - 1 : -1;
+    if (playing) setPlaying(false);
+    go(k, k >= 0 && k < N && at?.[2] ? Math.min(+at[2], R.katas[k].steps.length) - 1 : -1);
+    return true;
+  }
+  addEventListener("hashchange", () => openAt(location.hash));
+  if (!openAt(location.hash)) go(-1, -1);
 </script>
