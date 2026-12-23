@@ -123,7 +123,7 @@ KATAS = [
         ],
     },
     {
-        "title": "Follow the rewrite",
+        "title": "Follow",
         "steps": [
             commit(
                 "bob",

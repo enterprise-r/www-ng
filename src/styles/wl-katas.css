@@ -311,6 +311,9 @@
   color: var(--belt);
   border-color: var(--belt);
 }
+.wk-chapter .wk-label {
+  white-space: nowrap;
+}
 .wk-chapter:hover {
   background: var(--ui-bg);
 }
@@ -430,6 +433,16 @@
   .wk-slide p,
   .wk-slide li {
     font-size: 0.95rem;
+  }
+}
+
+/* The chapter pill keeps to one line on the narrowest phones. */
+@media (max-width: 24rem) {
+  .wk-chapters {
+    margin-left: 0;
+  }
+  .wk-chapter {
+    letter-spacing: 0.02em;
   }
 }
 
