@@ -1,6 +1,7 @@
 ---
-// The wl dojo: Alice and Bob share worklines on one origin, Carol moves main. Every command and
-// its output was recorded for real by scripts/wl-katas/record.py into katas.json; this replays it.
+// The wl git dojo: Alice and Bob share worklines on one origin, Carol moves main. Every command
+// and its output was recorded for real by scripts/wl-katas/record.py into katas.json; this
+// replays it.
 import data from "./wl-katas/katas.json";
 import "../styles/wl-katas.css";
 ---
@@ -26,7 +27,7 @@ import "../styles/wl-katas.css";
     </div>
     <section class="wk-slide" data-slide="intro">
       <h1>
-        Welcome to the <img class="wk-logo" src="/blog/wl-dojo/wl-on-black.svg" alt="wl" width="240" height="240" /> dojo
+        Welcome to the <img class="wk-logo" src="/blog/wl-dojo/wl-on-black.svg" alt="wl" width="240" height="240" /> git dojo
       </h1>
       <p>
         Nine katas, from white belt to a black belt with a green streak. Every command and every
@@ -486,7 +487,7 @@ import "../styles/wl-katas.css";
 
   function chapter(k: number) {
     const belt = span(k === N - 1 ? "wk-belt wk-belt-streak" : "wk-belt");
-    const label = k < 0 ? "Dojo" : k >= N ? "Your turn" : `${k + 1} ${R.katas[k].title}`;
+    const label = k < 0 ? "0 Git dojo" : k >= N ? "Your turn" : `${k + 1} ${R.katas[k].title}`;
     return [belt, span("wk-label", label)];
   }
 
