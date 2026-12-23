@@ -1122,7 +1122,7 @@
             [0.7, "origin f483b71 Document the setup"],
             [0.7, "origin 7cdf85e Add the login page [login]"],
             [0.7, "origin a9dd7e1 Style the login form [login]"],
-            [0.7, "login moved on origin since up, run up"]
+            [0.7, "login moved on origin since up, rebase it"]
           ],
           "frames": [],
           "rc": 1,
