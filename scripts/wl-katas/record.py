@@ -347,26 +347,38 @@ def rollup(items):
     return "failed"
 
 
-def ci_running(state):
-    """Whether an open pull request waits on CI: for its head to be origin's, or its checks."""
+def ci_unstarted(state):
+    """Whether the CI of an open pull request has yet to show: its head is not origin's, or has
+    no checks."""
     return any(
         pr["state"] == "OPEN"
         and (
             pr["headRefOid"] != state["origin"].get(pr["headRefName"])
-            or pr["checks"] in ("none", "running")
+            or pr["headRefOid"] not in state["checks"]
+            or pr["checks"] == "none"
         )
         for pr in state["prs"]
     )
 
 
-def settle(box, graph, rec, end):
-    """Wait for the CI that step rec started to finish, as frames of rec after its command ended
-    at end, so that no check runs on into the steps after it."""
-    while ci_running(rec["state"]):
+def ci_running(state):
+    """Whether an open pull request waits on CI to start or to finish."""
+    return ci_unstarted(state) or any(
+        pr["state"] == "OPEN" and pr["checks"] == "running" for pr in state["prs"]
+    )
+
+
+def settle(box, graph, rec, end, waiting):
+    """Wait while waiting(state) holds for the CI that step rec started, as frames of rec after
+    its command ended at end: CI starts in the step that starts it, and runs on only into a step
+    that waits for it."""
+    while waiting(rec["state"]):
         if time.monotonic() - end > 600:
             sys.exit(f"CI still running 10 minutes after {rec['who']}$ {rec['cmd']}")
         state = snapshot(box, graph)
         if state != rec["state"]:
+            if not rec["frames"] or rec["frames"][-1][1] != rec["state"]:
+                rec["frames"].append([rec["secs"], rec["state"]])
             rec["frames"].append([round(rec["secs"] + time.monotonic() - end, 1), state])
         rec["state"] = state
 
@@ -381,8 +393,8 @@ def main(wl, workdir, out):
         print(f"\n== {n}. {kata['title']}\n")
         steps = []
         for s in kata["steps"]:
-            if not s["watch"] and prev:
-                settle(box, graph, *prev)
+            if prev:
+                settle(box, graph, *prev, ci_unstarted if s["watch"] else ci_running)
             rec = run(box, s, graph)
             rec["state"] = snapshot(box, graph)
             prev = rec, time.monotonic()
