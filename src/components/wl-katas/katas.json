@@ -2360,8 +2360,8 @@
           "cmd": "wl close --no-merge",
           "caption": "The theme does it already. The dry run lists the loss.",
           "lines": [
-            [0.4, "lost 3f0918f Add a dark mode [dark-mode]"],
-            [0.9, "dark-mode closed (dry-run)"]
+            [0.4, "discarded 3f0918f Add a dark mode [dark-mode]"],
+            [0.9, "dark-mode discarded (dry-run)"]
           ],
           "frames": [],
           "rc": 0,
@@ -2403,7 +2403,7 @@
           "who": "bob",
           "cmd": "wl close --no-merge --apply",
           "caption": "Discarded, with its commits, and back to main.",
-          "lines": [[2.8, "dark-mode closed"]],
+          "lines": [[2.8, "dark-mode discarded"]],
           "frames": [],
           "rc": 0,
           "secs": 2.8,
