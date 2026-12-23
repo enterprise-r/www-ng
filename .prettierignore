@@ -1,2 +1,6 @@
-# Vendored files stay as their sources wrote them.
+# Vendored files stay as their sources wrote them: scripts/vendor-branding.sh copies the brand
+# files, which vendor/MANIFEST checks.
 public/animations/*/fonts/
+src/styles/palette.css
+src/styles/palette.json
+src/styles/theme/
