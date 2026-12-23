@@ -1,0 +1,544 @@
+---
+// The wl dojo: Alice and Bob share worklines on one origin, Carol moves main. Every command and
+// its output was recorded for real by scripts/wl-katas/record.py into katas.json; this replays it.
+import data from "./wl-katas/katas.json";
+import "../styles/wl-katas.css";
+---
+<div class="wk" data-who="alice">
+  <script type="application/json" id="wk-data" set:html={JSON.stringify(data)}></script>
+  <section class="wk-stage">
+    <div class="wk-term r-term" data-actor="alice">
+      <header><span class="wk-dot"></span>Alice <span class="wk-branch"></span></header>
+      <pre class="wk-screen" aria-live="off"></pre>
+    </div>
+    <div class="wk-origin r-term">
+      <header>origin <span class="wk-repo">github.com</span></header>
+      <div class="wk-prs"></div>
+      <div class="wk-graph"><svg aria-label="Commit graph"></svg></div>
+    </div>
+    <div class="wk-term r-term" data-actor="bob">
+      <header><span class="wk-dot"></span>Bob <span class="wk-branch"></span></header>
+      <pre class="wk-screen" aria-live="off"></pre>
+    </div>
+    <div class="wk-term r-term" data-actor="carol">
+      <header><span class="wk-dot"></span>Carol <span class="wk-branch"></span></header>
+      <pre class="wk-screen" aria-live="off"></pre>
+    </div>
+    <section class="wk-slide" data-slide="intro">
+      <h2>Welcome to the <span>wl</span> dojo</h2>
+      <p>
+        Nine katas, from white belt to a black belt with a green streak. Every command and every
+        output here was recorded for real, against a GitHub repository.
+      </p>
+      <h3>Dojo kun</h3>
+      <ol>
+        <li>Main is the only long-lived branch. A workline is a short walk.</li>
+        <li>Look before you write: every move that writes runs dry first.</li>
+        <li>Rewrite your own history freely, and never a colleague's work.</li>
+        <li>One leads the rewrite, the others follow.</li>
+        <li>Land green, by fast-forward only.</li>
+      </ol>
+    </section>
+    <section class="wk-slide" data-slide="outro">
+      <h2>Your turn</h2>
+      <p>wl is open source, and its README is the way on from here.</p>
+      <p>
+        <a class="wk-gh" href="https://github.com/enterprise-r/wl" target="_blank" rel="noopener">github.com/enterprise-r/wl</a>
+      </p>
+      <p class="wk-hint">Star it, try it on your next branch, and tell us how it goes.</p>
+    </section>
+  </section>
+  <div class="wk-bar">
+    <div class="wk-controls r-unguarded">
+      <button class="wk-btn" data-act="prev" aria-label="Previous step">◀</button>
+      <button class="wk-btn wk-play" data-act="play" aria-label="Play">▶</button>
+      <button class="wk-btn" data-act="next" aria-label="Next step">▶▶</button>
+      <div class="wk-chapters">
+        <button class="wk-chapter" aria-haspopup="menu" aria-expanded="false" aria-label="Choose a kata"></button>
+        <div class="wk-menu" role="menu" hidden></div>
+      </div>
+    </div>
+    <p class="wk-caption" aria-live="polite"></p>
+  </div>
+</div>
+
+<script>
+  type Person = { head: string | null; tip: string | null };
+  type Pr = { number: number; title: string; state: string; isDraft: boolean; headRefName: string; headRefOid: string; checks: string };
+  type State = { origin: Record<string, string>; alice: Person; bob: Person; carol: Person; prs: Pr[]; checks: Record<string, string> };
+  // lines and frames come with the seconds they took to appear while the command ran.
+  type Step = { who: string; cmd: string; caption: string; lines: [number, string][]; frames: [number, State][]; rc: number; secs: number; state: State };
+  type Kata = { title: string; steps: Step[] };
+  type Replay = { commits: Record<string, { parents: string[]; subject: string }>; start: State; katas: Kata[] };
+
+  const root = document.querySelector<HTMLElement>(".wk")!;
+  const R: Replay = JSON.parse(document.getElementById("wk-data")!.textContent!);
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const svg = root.querySelector<SVGSVGElement>(".wk-graph svg")!;
+  const NAMES: Record<string, string> = { alice: "Alice", bob: "Bob", carol: "Carol" };
+  const ROW = 30, LANE = 18, LABELS = 230, NS = "http://www.w3.org/2000/svg";
+  // Main's history below the last commit that matters is left out, but never under this many.
+  const MAIN_MIN = 5;
+  // Belt colours, white to bright green: the last kata is the green streak.
+  const BELTS = ["fg-bright", "yellow", "orange", "green", "blue", "magenta", "red", "brown", "green-bright"];
+  const N = R.katas.length;
+  const MARKS: Record<string, [string, string]> = { SUCCESS: ["✓", "wk-ok"], PENDING: ["•", "wk-wait"], EXPECTED: ["•", "wk-wait"], FAILURE: ["✗", "wk-bad"], ERROR: ["✗", "wk-bad"] };
+
+  let kata = 0, step = -1, playing = false, timer = 0, typing = 0;
+
+  function stateAt(k: number, i: number): State {
+    if (k >= N) return stateAt(N - 1, R.katas[N - 1].steps.length - 1);
+    if (k < 0) return R.start;
+    if (i >= 0) return R.katas[k].steps[i].state;
+    for (let kk = k - 1; kk >= 0; kk--) {
+      const s = R.katas[kk].steps;
+      if (s.length) return s[s.length - 1].state;
+    }
+    return R.start;
+  }
+
+  // Graph layout: one commit per row, newest on top, main in lane 0.
+  type Chip = { id: string; label: string; kind: string; sha: string };
+  type Layout = { pos: Map<string, { x: number; y: number; lane: number }>; chips: Chip[]; pushed: Set<string>; rows: number; checks: Record<string, string>; tail: string | null };
+
+  function ancestors(tips: string[]): Set<string> {
+    const seen = new Set<string>();
+    const stack = [...tips];
+    while (stack.length) {
+      const c = stack.pop()!;
+      if (!c || seen.has(c) || !R.commits[c]) continue;
+      seen.add(c);
+      stack.push(...R.commits[c].parents);
+    }
+    return seen;
+  }
+
+  function layout(s: State, carol: boolean): Layout {
+    const chips: Chip[] = [];
+    for (const [b, sha] of Object.entries(s.origin)) chips.push({ id: `o:${b}`, label: `origin/${b}`, kind: b === "main" ? "main" : "origin", sha });
+    for (const a of ["alice", "bob"] as const) {
+      const p = s[a];
+      if (p.tip) chips.push({ id: `p:${a}`, label: NAMES[a], kind: a, sha: p.tip });
+    }
+    if (carol && s.carol.tip) chips.push({ id: "p:carol", label: "Carol", kind: "carol", sha: s.carol.tip });
+    const all = ancestors(chips.map((c) => c.sha));
+    const pushed = ancestors(Object.values(s.origin));
+    // Segments: main's first-parent chain, then each chip's commits not yet placed. Each is
+    // drawn as one block of rows, a later one above, so every commit sits above its parent.
+    const lane = new Map<string, number>();
+    const segs: string[][] = [];
+    for (const tip of [s.origin.main, ...chips.map((c) => c.sha)]) {
+      const seg: string[] = [];
+      for (let c: string | undefined = tip; c && all.has(c) && !lane.has(c); c = R.commits[c].parents[0]) {
+        lane.set(c, segs.length);
+        seg.push(c);
+      }
+      if (seg.length) segs.push(seg);
+    }
+    // Keep main down to where the others fork or point, and one more.
+    const main = segs[0];
+    let need = -1;
+    for (const seg of segs.slice(1)) need = Math.max(need, main.indexOf(R.commits[seg[seg.length - 1]].parents[0]));
+    for (const chip of chips) need = Math.max(need, main.indexOf(chip.sha));
+    const cut = main.splice(Math.max(need + 2, MAIN_MIN));
+    const tail = cut.length ? main[main.length - 1] : null;
+    const order = segs.reverse().flat();
+    const pos = new Map<string, { x: number; y: number; lane: number }>();
+    order.forEach((c, i) => pos.set(c, { x: LABELS + 12 + lane.get(c)! * LANE, y: 18 + i * ROW, lane: lane.get(c)! }));
+    return { pos, chips, pushed, rows: order.length, checks: s.checks ?? {}, tail };
+  }
+
+  let shown: Layout | null = null;
+  let anim = 0;
+
+  function el(tag: string, attrs: Record<string, string | number>, text?: string) {
+    const e = document.createElementNS(NS, tag);
+    for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, String(v));
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+
+  function subject(c: string, x: number, y: number, op: number) {
+    const t = el("text", { x, y: y + 4, class: "wk-subject", opacity: op });
+    const s = R.commits[c].subject;
+    const m = s.match(/^((?:fixup|amend|squash)! )?(.*?)( \[[^\]]+\])?$/)!;
+    t.append(el("tspan", { class: "wk-sha" }, c.slice(0, 7) + " "));
+    if (m[1]) t.append(el("tspan", { class: "wk-fix" }, m[1]));
+    t.append(el("tspan", {}, m[2]));
+    return t;
+  }
+
+  function draw(from: Layout | null, to: Layout, f: number) {
+    const e = f < 0.5 ? 2 * f * f : 1 - (-2 * f + 2) ** 2 / 2;
+    const lerp = (a: number, b: number) => a + (b - a) * e;
+    const textX = (l: Layout) => LABELS + 24 + Math.max(0, ...[...l.pos.values()].map((p) => p.lane)) * LANE;
+    const tx = from ? lerp(textX(from), textX(to)) : textX(to);
+    const shas = new Set([...to.pos.keys(), ...(from ? from.pos.keys() : [])]);
+    const at = (c: string) => {
+      const a = from?.pos.get(c), b = to.pos.get(c);
+      if (a && b) return { x: lerp(a.x, b.x), y: lerp(a.y, b.y), op: 1 };
+      if (b) return { ...b, op: e };
+      return { ...a!, op: 1 - e };
+    };
+    svg.replaceChildren();
+    const rows = Math.max(to.rows, from ? lerp(from.rows, to.rows) : 0);
+    const edges = el("g", { class: "wk-edges" }), nodes = el("g", {}), texts = el("g", {}), chips = el("g", {});
+    for (const c of shas) {
+      const p = at(c);
+      if (c === (to.pos.has(c) ? to : from!).tail) {
+        edges.append(el("path", { d: `M${p.x},${p.y} L${p.x},${p.y + ROW * 0.8}`, class: "wk-tail", opacity: p.op }));
+      }
+      for (const parent of R.commits[c].parents) {
+        if (!shas.has(parent)) continue;
+        // A branch runs down its own outer lane and bends into its parent only at the fork,
+        // so it never crosses another line or its commits.
+        const q = at(parent);
+        const bend = Math.max(p.y, q.y - ROW * 0.8);
+        edges.append(el("path", { d: `M${p.x},${p.y} L${p.x},${bend} C${p.x},${q.y} ${p.x},${q.y} ${q.x},${q.y}`, opacity: Math.min(p.op, q.op) }));
+      }
+      const live = to.pos.has(c) ? to : from!;
+      nodes.append(el("circle", { cx: p.x, cy: p.y, r: 5, opacity: p.op, class: live.pushed.has(c) ? "wk-node" : "wk-node wk-local" }));
+      const mark = MARKS[live.checks[c]];
+      if (mark) texts.append(el("text", { x: tx + 6, y: p.y + 4.5, class: mark[1], opacity: p.op, "text-anchor": "middle" }, mark[0]));
+      texts.append(subject(c, tx + 20, p.y, p.op));
+    }
+    // Chips: right-aligned in the label column, stacked leftwards when they share a commit.
+    const chipSet = new Map(to.chips.map((c) => [c.id, c]));
+    for (const c of from?.chips ?? []) if (!chipSet.has(c.id)) chipSet.set(c.id, c);
+    const width = (c: Chip) => c.label.length * 7.8 + 16;
+    const slots = (l: Layout | null) => {
+      const m = new Map<string, number>();
+      if (!l) return m;
+      const used = new Map<string, number>();
+      for (const c of l.chips) {
+        const off = used.get(c.sha) ?? 0;
+        m.set(c.id, off);
+        used.set(c.sha, off + width(c) + 4);
+      }
+      return m;
+    };
+    const sf = slots(from), st = slots(to);
+    for (const [id, c] of chipSet) {
+      const a = from?.chips.find((x) => x.id === id), b = to.chips.find((x) => x.id === id);
+      const pa = a && from!.pos.get(a.sha), pb = b && to.pos.get(b.sha);
+      if (!pa && !pb) continue;
+      const y = pa && pb ? lerp(pa.y, pb.y) : (pb ?? pa)!.y;
+      const off = a && b ? lerp(sf.get(id)!, st.get(id)!) : (b ? st.get(id)! : sf.get(id)!);
+      const op = a && b ? 1 : b ? e : 1 - e;
+      const w = width(c), x = LABELS - off - w;
+      const g = el("g", { class: `wk-chip wk-chip-${c.kind}`, opacity: op });
+      g.append(el("rect", { x, y: y - 11, width: w, height: 22, rx: 11 }));
+      g.append(el("text", { x: x + w / 2, y: y + 4.5, "text-anchor": "middle" }, c.label));
+      chips.append(g);
+    }
+    svg.append(edges, nodes, texts, chips);
+    svg.setAttribute("viewBox", `0 0 ${tx + 420} ${rows * ROW + 30}`);
+    fit();
+  }
+
+  function fit() {
+    const { width: w, height: h } = svg.viewBox.baseVal;
+    if (!w) return;
+    const box = svg.parentElement!;
+    const k = Math.max(0, Math.min(1, (box.clientWidth - 24) / w, (box.clientHeight - 8) / h));
+    svg.style.width = `${w * k}px`;
+    svg.style.height = `${h * k}px`;
+  }
+
+  function showGraph(s: State, animate: boolean, carol: boolean) {
+    const to = layout(s, carol);
+    cancelAnimationFrame(anim);
+    if (!animate || reduced || !shown) {
+      draw(null, to, 1);
+      shown = to;
+      return;
+    }
+    const from = shown, t0 = performance.now(), dur = 700;
+    shown = to;
+    const tick = (t: number) => {
+      const f = Math.min(1, (t - t0) / dur);
+      draw(from, to, f);
+      if (f < 1) anim = requestAnimationFrame(tick);
+    };
+    anim = requestAnimationFrame(tick);
+  }
+
+  function showPrs(k: number, s: State) {
+    const before = stateAt(k, -1);
+    const done = new Set(before.prs.filter((p) => p.state !== "OPEN").map((p) => p.number));
+    const box = root.querySelector(".wk-prs")!;
+    box.replaceChildren();
+    for (const pr of s.prs.filter((p) => !done.has(p.number))) {
+      const status = pr.state === "MERGED" ? "merged" : pr.state === "CLOSED" ? "closed" : pr.isDraft ? "draft" : "ready";
+      const checks = { none: "", running: "CI running", passed: "CI passed", failed: "CI failed" }[pr.checks];
+      const d = document.createElement("div");
+      d.className = `wk-pr wk-pr-${status}`;
+      d.innerHTML = `<b>#${pr.number}</b> ${pr.title} <span class="wk-pill">${status}</span>${checks ? ` <span class="wk-ci wk-ci-${pr.checks}">${checks}</span>` : ""}`;
+      box.append(d);
+    }
+  }
+
+  function showBranches(s: State) {
+    for (const a of ["alice", "bob", "carol"] as const) root.querySelector(`[data-actor=${a}] .wk-branch`)!.textContent = s[a].head ?? "";
+  }
+
+  function prompt(branch: string | null) {
+    const p = document.createElement("span");
+    p.className = "wk-ps";
+    p.textContent = `~/app${branch ? ` (${branch})` : ""} $ `;
+    return p;
+  }
+
+  function outLines(st: Step, upto = Infinity) {
+    const frag = document.createDocumentFragment();
+    const last = st.lines.length - 1;
+    st.lines.forEach(([t, line], i) => {
+      if (t > upto) return;
+      const s = document.createElement("span");
+      const listed = /^[0-9a-f]{7}  # /.test(line);
+      s.className = line.startsWith("remote:") ? "wk-dim" : line.endsWith("(dry-run)") ? "wk-dry" : st.rc && !listed && i === last ? "wk-err" : "";
+      s.textContent = line + "\n";
+      frag.append(s);
+    });
+    return frag;
+  }
+
+  function screen(a: string) {
+    return root.querySelector<HTMLElement>(`[data-actor=${a}] .wk-screen`)!;
+  }
+
+  function span(cls: string, text = "") {
+    const s = document.createElement("span");
+    s.className = cls;
+    s.textContent = text;
+    return s;
+  }
+
+  const SPIN = "⠋⠙⠹⠸⠼⠴⠦⠧⠇⠏";
+
+  // Draw the terminals with the steps before i complete. Step i is complete too, unless
+  // `typed` says how much of its command is typed so far, or `live` how many of its seconds
+  // have run, its output up to then and a spinner after it.
+  function showTerms(k: number, i: number, typed?: number, live?: number) {
+    const steps = k >= 0 && k < N ? R.katas[k].steps : [];
+    for (const a of ["alice", "bob", "carol"]) {
+      const scr = screen(a);
+      scr.replaceChildren();
+      for (let j = a === "carol" ? Math.max(i, 0) : 0; j <= i; j++) {
+        const st = steps[j];
+        if (st.who !== a) continue;
+        scr.append(prompt(stateAt(k, j - 1)[a as "alice"].head));
+        if (j === i && typed !== undefined) {
+          scr.append(span("wk-cmd", st.cmd.slice(0, typed)), span("wk-cursor"));
+        } else if (j === i && live !== undefined) {
+          scr.append(span("wk-cmd", st.cmd), "\n", outLines(st, live), span("wk-spin", SPIN[Math.floor(live * 8) % SPIN.length]));
+        } else {
+          scr.append(span("wk-cmd", st.cmd), "\n", outLines(st));
+        }
+      }
+      if (steps[i]?.who !== a || (typed === undefined && live === undefined)) {
+        scr.append(prompt(stateAt(k, i)[a as "alice"].head));
+      }
+      scr.scrollTop = scr.scrollHeight;
+    }
+  }
+
+  // kata -1 is the intro slide and N the outro; a slide has step -1.
+  function render(animate: boolean, s = stateAt(kata, step)) {
+    const slide = kata < 0 ? "intro" : kata >= N ? "outro" : "";
+    const k = R.katas[kata];
+    const st = k?.steps[step];
+    root.dataset.slide = slide;
+    root.querySelectorAll<HTMLElement>(".wk-slide").forEach((el) => el.classList.toggle("is-up", el.dataset.slide === slide));
+    if (st && st.who !== "carol") root.dataset.who = st.who;
+    root.querySelectorAll<HTMLElement>(".wk-term").forEach((t) => {
+      t.classList.toggle("is-active", !!st && t.dataset.actor === st.who);
+      if (t.dataset.actor === "carol") t.classList.toggle("is-up", st?.who === "carol");
+    });
+    root.querySelectorAll(".wk-menu button").forEach((b, i) => b.setAttribute("aria-current", String(i - 1 === kata)));
+    beltOf(pill, kata);
+    pill.replaceChildren(...chapter(kata));
+    if (k) pill.append(span("wk-steps", `${step + 1}/${k.steps.length}`));
+    const cap = root.querySelector(".wk-caption")!;
+    cap.replaceChildren();
+    if (st) {
+      const who = document.createElement("b");
+      who.className = `wk-who-${st.who}`;
+      who.textContent = NAMES[st.who];
+      cap.append(who, " ", st.caption);
+    } else {
+      cap.textContent = slide === "intro" ? "Bow in." : slide ? "Bow out." : k.title;
+      if (slide === "intro") cap.append(keys());
+    }
+    showGraph(s, animate, st?.who === "carol");
+    showPrs(kata, s);
+    showBranches(s);
+  }
+
+  function go(k: number, i: number) {
+    stopTyping();
+    kata = k;
+    step = i;
+    render(true);
+    showTerms(kata, step);
+  }
+
+  function stopTyping() {
+    clearInterval(typing);
+    clearTimeout(timer);
+  }
+
+  function forward(): [number, number] | null {
+    if (kata >= N) return null;
+    if (kata >= 0 && step + 1 < R.katas[kata].steps.length) return [kata, step + 1];
+    return [kata + 1, -1];
+  }
+
+  function backward(): [number, number] | null {
+    if (step >= 0) return [kata, step - 1];
+    if (kata < 0) return null;
+    return kata === 0 ? [-1, -1] : [kata - 1, R.katas[kata - 1].steps.length - 1];
+  }
+
+  function play() {
+    const nxt = forward();
+    if (!nxt) return setPlaying(false);
+    const [k, i] = nxt;
+    if (i < 0) {
+      go(k, i);
+      if (k >= N) return setPlaying(false);
+      timer = window.setTimeout(play, 1800);
+      return;
+    }
+    const st = R.katas[k].steps[i];
+    kata = k;
+    step = i;
+    const done = () => {
+      render(true);
+      showTerms(kata, step);
+      const hold = 1800 + st.caption.length * 30 + Math.min(st.lines.length, 10) * 120;
+      timer = window.setTimeout(play, hold);
+    };
+    if (reduced) return done();
+    const run = () => {
+      // The CI a step starts settles before the next: its frames may run past the command.
+      const end = Math.max(st.secs, ...st.frames.map(([t]) => t));
+      const dur = Math.min(Math.max(end * 0.2, 0.35), 12) * 1000;
+      const t0 = performance.now();
+      let frame = -1;
+      typing = window.setInterval(() => {
+        const f = Math.min(1, (performance.now() - t0) / dur);
+        const live = f * end;
+        if (live < st.secs) showTerms(kata, i, undefined, live);
+        else showTerms(kata, i);
+        const seen = st.frames.filter(([t]) => t <= live).length - 1;
+        if (seen !== frame) {
+          frame = seen;
+          render(true, seen >= 0 ? st.frames[seen][1] : stateAt(kata, i - 1));
+        }
+        if (f >= 1) {
+          clearInterval(typing);
+          done();
+        }
+      }, 100);
+    };
+    let n = 0;
+    render(false, stateAt(kata, i - 1));
+    showTerms(kata, i, 0);
+    typing = window.setInterval(() => {
+      showTerms(kata, i, ++n);
+      if (n >= st.cmd.length) {
+        clearInterval(typing);
+        timer = window.setTimeout(run, 250);
+      }
+    }, 32);
+  }
+
+  function setPlaying(on: boolean) {
+    playing = on;
+    const b = root.querySelector<HTMLButtonElement>(".wk-play")!;
+    b.textContent = on ? "❚❚" : "▶";
+    b.setAttribute("aria-label", on ? "Pause" : "Play");
+    stopTyping();
+    if (on && kata >= N) go(-1, -1);
+    if (on) {
+      // The intro is read at the reader's pace: play starts the first kata.
+      if (kata < 0) go(0, -1);
+      play();
+    } else {
+      render(false);
+      showTerms(kata, step);
+    }
+  }
+
+  function chapter(k: number) {
+    const belt = span(k === N - 1 ? "wk-belt wk-belt-streak" : "wk-belt");
+    const label = k < 0 ? "Dojo" : k >= N ? "Your turn" : `${k + 1} ${R.katas[k].title}`;
+    return [belt, span("wk-label", label)];
+  }
+
+  function beltOf(el: HTMLElement, k: number) {
+    el.style.setProperty("--belt", k >= 0 && k < N ? `var(--ui-${BELTS[k]})` : "var(--r-text-dim)");
+  }
+
+  function keys() {
+    const k = span("wk-keys");
+    k.innerHTML = "<kbd>Space</kbd> plays and pauses, <kbd>←</kbd> <kbd>→</kbd> step";
+    return k;
+  }
+
+  const pill = root.querySelector<HTMLButtonElement>(".wk-chapter")!;
+  const menu = root.querySelector<HTMLElement>(".wk-menu")!;
+  function openMenu(open: boolean) {
+    menu.hidden = !open;
+    pill.setAttribute("aria-expanded", String(open));
+    if (open) menu.querySelector<HTMLElement>("[aria-current=true]")?.focus();
+  }
+  for (let k = -1; k <= N; k++) {
+    const b = document.createElement("button");
+    b.setAttribute("role", "menuitem");
+    b.append(...chapter(k));
+    beltOf(b, k);
+    b.addEventListener("click", () => {
+      openMenu(false);
+      setPlaying(false);
+      go(k, -1);
+    });
+    menu.append(b);
+  }
+  pill.addEventListener("click", () => openMenu(menu.hidden));
+  document.addEventListener("click", (ev) => {
+    if (!menu.hidden && !(ev.target as Element).closest(".wk-chapters")) openMenu(false);
+  });
+  root.querySelector("[data-act=play]")!.addEventListener("click", () => setPlaying(!playing));
+  root.querySelector("[data-act=next]")!.addEventListener("click", () => {
+    setPlaying(false);
+    const n = forward();
+    if (n) go(...n);
+  });
+  root.querySelector("[data-act=prev]")!.addEventListener("click", () => {
+    setPlaying(false);
+    const n = backward();
+    if (n) go(...n);
+  });
+  addEventListener("resize", fit);
+  document.addEventListener("keydown", (ev) => {
+    if (!menu.hidden) {
+      if (ev.key === "Escape") openMenu(false);
+      return;
+    }
+    if (ev.altKey || ev.ctrlKey || ev.metaKey) return;
+    if (ev.key === " ") {
+      if ((ev.target as Element).closest("button, a")) return;
+      ev.preventDefault();
+      setPlaying(!playing);
+    }
+    if (ev.key === "ArrowRight") root.querySelector<HTMLButtonElement>("[data-act=next]")!.click();
+    if (ev.key === "ArrowLeft") root.querySelector<HTMLButtonElement>("[data-act=prev]")!.click();
+  });
+
+  // #<kata>.<step>, both from 1, opens there; #0 is the intro and #<N+1> the outro.
+  const at = location.hash.match(/^#(\d+)(?:\.(\d+))?$/);
+  const k = at ? Math.min(+at[1], N + 1) - 1 : -1;
+  go(k, k >= 0 && k < N && at?.[2] ? Math.min(+at[2], R.katas[k].steps.length) - 1 : -1);
+</script>

@@ -6,6 +6,13 @@ export const feed = {
 
 export const posts = [
   {
+    title: "wl dojo",
+    slug: "wl-dojo",
+    date: new Date("2026-12-23T00:00:00Z"),
+    description:
+      "Welcome to the wl dojo: nine katas, white belt to green streak, recorded for real.",
+  },
+  {
     title: "Sitting at the 3top",
     slug: "sitting-at-the-3top",
     date: new Date("2026-12-08T00:00:00Z"),

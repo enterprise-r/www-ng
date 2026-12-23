@@ -1,0 +1,5137 @@
+{
+  "start": {
+    "origin": {
+      "main": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+    },
+    "checks": {},
+    "alice": {
+      "head": "main",
+      "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+    },
+    "bob": {
+      "head": "main",
+      "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+    },
+    "carol": {
+      "head": "main",
+      "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+    },
+    "prs": []
+  },
+  "commits": {
+    "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac": {
+      "parents": [],
+      "subject": "Start the app"
+    },
+    "a1c2549442f0b1f115ebcd1d25c08bdea78d5cf0": {
+      "parents": ["e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"],
+      "subject": "Add the login page [login]"
+    },
+    "d07bc61de8afb6bf7c0af030244470b0af7de621": {
+      "parents": ["a1c2549442f0b1f115ebcd1d25c08bdea78d5cf0"],
+      "subject": "Style the login form [login]"
+    },
+    "4d874468e14160cc85f3db22c8f3d7fce227c7bc": {
+      "parents": ["e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"],
+      "subject": "Document the setup"
+    },
+    "7406a9031ac14bbe7d2369e3363ca7360e2691f8": {
+      "parents": ["8dad166160e7b4f99f8e50ca95fd672bf3cc2e46"],
+      "subject": "Style the login form [login]"
+    },
+    "8dad166160e7b4f99f8e50ca95fd672bf3cc2e46": {
+      "parents": ["4d874468e14160cc85f3db22c8f3d7fce227c7bc"],
+      "subject": "Add the login page [login]"
+    },
+    "cd08f365b9eb5d2ab372e675384622b8771966b7": {
+      "parents": ["d07bc61de8afb6bf7c0af030244470b0af7de621"],
+      "subject": "Add the logout link [login]"
+    },
+    "54663777bb8188a8296687e9856ed67742b3ebb6": {
+      "parents": ["7406a9031ac14bbe7d2369e3363ca7360e2691f8"],
+      "subject": "Add the logout link [login]"
+    },
+    "9e0aad0f7279012e47ccb712e74d07f875edc558": {
+      "parents": ["54663777bb8188a8296687e9856ed67742b3ebb6"],
+      "subject": "fixup! Add the login page [login]"
+    },
+    "0e962f45b42b8a91f9473f4ab421d120844dbc9b": {
+      "parents": ["9e0aad0f7279012e47ccb712e74d07f875edc558"],
+      "subject": "amend! Style the login form [login]"
+    },
+    "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": {
+      "parents": ["3f84306585b6dc0e855d7a727e06449154b7da40"],
+      "subject": "Add the logout link [login]"
+    },
+    "3f84306585b6dc0e855d7a727e06449154b7da40": {
+      "parents": ["7c970a27048378ca08990411f9a7c0a62c2e4fac"],
+      "subject": "Style the login form for small screens [login]"
+    },
+    "7c970a27048378ca08990411f9a7c0a62c2e4fac": {
+      "parents": ["4d874468e14160cc85f3db22c8f3d7fce227c7bc"],
+      "subject": "Add the login page [login]"
+    },
+    "faa3d9ac7da49ea8c7c10cf877d2d1f8fe405756": {
+      "parents": ["2a110b2c738623dfecc8f0cc8a85095eb0efd54a"],
+      "subject": "Add a dark mode [dark-mode]"
+    },
+    "11cae93aa96cf041fe40b6cde579f08724603e28": {
+      "parents": ["2a110b2c738623dfecc8f0cc8a85095eb0efd54a"],
+      "subject": "Add the search box [search]"
+    },
+    "fc895d4832812af96ea8840808583fdcef1b87d1": {
+      "parents": ["11cae93aa96cf041fe40b6cde579f08724603e28"],
+      "subject": "Rank the results [search]"
+    },
+    "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837": {
+      "parents": ["2a110b2c738623dfecc8f0cc8a85095eb0efd54a"],
+      "subject": "Note the login"
+    },
+    "22e3aa67f839a8bbf9aae0504462a030b1db117f": {
+      "parents": ["296e71e91b7cfd50311420683c80289c7ee59464"],
+      "subject": "Rank the results [search]"
+    },
+    "296e71e91b7cfd50311420683c80289c7ee59464": {
+      "parents": ["e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"],
+      "subject": "Add the search box [search]"
+    },
+    "9aefecdcaa906cc528130d67b5d0e0da824d6737": {
+      "parents": ["fc895d4832812af96ea8840808583fdcef1b87d1"],
+      "subject": "Break ties by date [search]"
+    },
+    "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed": {
+      "parents": ["22e3aa67f839a8bbf9aae0504462a030b1db117f"],
+      "subject": "Break ties by date [search]"
+    },
+    "87a790e62a53847b2b35499e7975aa0e2bb3695d": {
+      "parents": ["ad5eb3fd43a46fc483e0b04b6c38e5636379dfed"],
+      "subject": "fixup! Add the search box [search]"
+    },
+    "52c3d72088376487fff257020608672531da3d87": {
+      "parents": ["38f35098b3d2e24a5c388503237009722782420a"],
+      "subject": "Break ties by date [search]"
+    },
+    "38f35098b3d2e24a5c388503237009722782420a": {
+      "parents": ["11c6806f82ce08951f8513c450d9be104a0f5533"],
+      "subject": "Rank the results [search]"
+    },
+    "11c6806f82ce08951f8513c450d9be104a0f5533": {
+      "parents": ["e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"],
+      "subject": "Add the search box [search]"
+    },
+    "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58": {
+      "parents": ["52c3d72088376487fff257020608672531da3d87"],
+      "subject": "Add the profile page [profile]"
+    },
+    "47df640483bf162ecaf9ae44a979549fd4f2113f": {
+      "parents": ["31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58"],
+      "subject": "Show the avatar [profile]"
+    },
+    "c3587e38e9996635f0e2cec89702a6e1f5fd75ba": {
+      "parents": ["47df640483bf162ecaf9ae44a979549fd4f2113f"],
+      "subject": "Edit the bio [profile]"
+    }
+  },
+  "katas": [
+    {
+      "title": "Open and join",
+      "steps": [
+        {
+          "who": "alice",
+          "cmd": "wl branch login",
+          "caption": "Alice opens the workline login, from origin/main.",
+          "lines": [[0.9, "login"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.9,
+          "state": {
+            "origin": {
+              "main": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "checks": {},
+            "alice": {
+              "head": "login",
+              "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "bob": {
+              "head": "main",
+              "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "prs": []
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "git commit -m \"Add the login page\"",
+          "caption": "She commits. The hook ends the subject with the tag [login].",
+          "lines": [
+            [0.0, "[login a1c2549] Add the login page [login]"],
+            [0.0, " 1 file changed, 1 insertion(+)"],
+            [0.0, " create mode 100644 login.html"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.0,
+          "state": {
+            "origin": {
+              "main": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "checks": {},
+            "alice": {
+              "head": "login",
+              "tip": "a1c2549442f0b1f115ebcd1d25c08bdea78d5cf0"
+            },
+            "bob": {
+              "head": "main",
+              "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "prs": []
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl push",
+          "caption": "push publishes it and tracks origin/login.",
+          "lines": [
+            [1.9, "remote: "],
+            [1.9, "remote: Create a pull request for 'login' on GitHub by visiting:        "],
+            [
+              1.9,
+              "remote:      https://github.com/enterprise-r/wl-katas-sandbox/pull/new/login        "
+            ],
+            [1.9, "remote: "],
+            [1.9, "login pushed"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 1.9,
+          "state": {
+            "origin": {
+              "login": "a1c2549442f0b1f115ebcd1d25c08bdea78d5cf0",
+              "main": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "checks": {},
+            "alice": {
+              "head": "login",
+              "tip": "a1c2549442f0b1f115ebcd1d25c08bdea78d5cf0"
+            },
+            "bob": {
+              "head": "main",
+              "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "prs": []
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl up login",
+          "caption": "Bob joins the workline from a clean main.",
+          "lines": [[0.6, "login joined"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.6,
+          "state": {
+            "origin": {
+              "login": "a1c2549442f0b1f115ebcd1d25c08bdea78d5cf0",
+              "main": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "checks": {},
+            "alice": {
+              "head": "login",
+              "tip": "a1c2549442f0b1f115ebcd1d25c08bdea78d5cf0"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "a1c2549442f0b1f115ebcd1d25c08bdea78d5cf0"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "prs": []
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "git commit -m \"Style the login form\"",
+          "caption": "He commits on top of Alice's work.",
+          "lines": [
+            [0.0, "[login d07bc61] Style the login form [login]"],
+            [0.0, " 1 file changed, 1 insertion(+)"],
+            [0.0, " create mode 100644 style.css"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.0,
+          "state": {
+            "origin": {
+              "login": "a1c2549442f0b1f115ebcd1d25c08bdea78d5cf0",
+              "main": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "checks": {},
+            "alice": {
+              "head": "login",
+              "tip": "a1c2549442f0b1f115ebcd1d25c08bdea78d5cf0"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "prs": []
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl push",
+          "caption": "A plain push: it only fast-forwards origin/login.",
+          "lines": [[1.8, "login pushed"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 1.8,
+          "state": {
+            "origin": {
+              "login": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+              "main": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "checks": {},
+            "alice": {
+              "head": "login",
+              "tip": "a1c2549442f0b1f115ebcd1d25c08bdea78d5cf0"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "prs": []
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl up",
+          "caption": "Alice takes Bob's commit.",
+          "lines": [[0.6, "d07bc61 Style the login form [login]"], [0.6, "login up"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.6,
+          "state": {
+            "origin": {
+              "login": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+              "main": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "checks": {},
+            "alice": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "prs": []
+          }
+        }
+      ]
+    },
+    {
+      "title": "Propose",
+      "steps": [
+        {
+          "who": "alice",
+          "cmd": "wl pr",
+          "caption": "Every move that writes runs dry first: here is the pull request.",
+          "lines": [
+            [1.0, "- Add the login page [login]"],
+            [1.0, "- Style the login form [login]"],
+            [1.0, "login opened as a draft (dry-run)"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 1.0,
+          "state": {
+            "origin": {
+              "login": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+              "main": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "checks": {},
+            "alice": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "prs": []
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl pr --apply",
+          "caption": "It opens as a draft, its body the list of commits.",
+          "lines": [
+            [2.8, "https://github.com/enterprise-r/wl-katas-sandbox/pull/1"],
+            [2.8, "login opened as a draft"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 2.8,
+          "state": {
+            "origin": {
+              "login": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+              "main": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "checks": {},
+            "alice": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "login",
+                "headRefOid": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+                "checks": "none"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl checks --wait",
+          "caption": "CI runs on the draft. checks waits for it.",
+          "lines": [
+            [
+              23.7,
+              "#1 https://github.com/enterprise-r/wl-katas-sandbox/pull/1 draft, checks passed"
+            ]
+          ],
+          "frames": [
+            [
+              0.0,
+              {
+                "origin": {
+                  "login": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+                  "main": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+                },
+                "checks": {},
+                "alice": {
+                  "head": "login",
+                  "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+                },
+                "bob": {
+                  "head": "login",
+                  "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "login",
+                    "headRefOid": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+                    "checks": "none"
+                  }
+                ]
+              }
+            ],
+            [
+              4.1,
+              {
+                "origin": {
+                  "login": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+                  "main": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+                },
+                "checks": {},
+                "alice": {
+                  "head": "login",
+                  "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+                },
+                "bob": {
+                  "head": "login",
+                  "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "login",
+                    "headRefOid": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+                    "checks": "running"
+                  }
+                ]
+              }
+            ],
+            [
+              5.5,
+              {
+                "origin": {
+                  "login": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+                  "main": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+                },
+                "checks": {
+                  "d07bc61de8afb6bf7c0af030244470b0af7de621": "PENDING"
+                },
+                "alice": {
+                  "head": "login",
+                  "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+                },
+                "bob": {
+                  "head": "login",
+                  "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "login",
+                    "headRefOid": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+                    "checks": "running"
+                  }
+                ]
+              }
+            ],
+            [
+              14.2,
+              {
+                "origin": {
+                  "login": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+                  "main": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+                },
+                "checks": {
+                  "d07bc61de8afb6bf7c0af030244470b0af7de621": "SUCCESS"
+                },
+                "alice": {
+                  "head": "login",
+                  "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+                },
+                "bob": {
+                  "head": "login",
+                  "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "login",
+                    "headRefOid": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+                    "checks": "passed"
+                  }
+                ]
+              }
+            ]
+          ],
+          "rc": 0,
+          "secs": 24.1,
+          "state": {
+            "origin": {
+              "login": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+              "main": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "checks": {
+              "d07bc61de8afb6bf7c0af030244470b0af7de621": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e2f117d7d7e0cfa824a48b4458fa9e71d7507fac"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "login",
+                "headRefOid": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+                "checks": "passed"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Main moved",
+      "steps": [
+        {
+          "who": "carol",
+          "cmd": "git pull -q && git commit -qm \"Document the setup\" && git push -q origin main",
+          "caption": "Meanwhile Carol pushes a commit to main.",
+          "lines": [],
+          "frames": [],
+          "rc": 0,
+          "secs": 2.1,
+          "state": {
+            "origin": {
+              "login": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {
+              "d07bc61de8afb6bf7c0af030244470b0af7de621": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "login",
+                "headRefOid": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl status",
+          "caption": "Alice sees login is behind origin/main.",
+          "lines": [
+            [0.0, "branch login"],
+            [0.0, "dirty -"],
+            [0.6, "line -"],
+            [0.6, "main +2 -1"],
+            [1.1, "pr wl-katas-sandbox#1"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 1.1,
+          "state": {
+            "origin": {
+              "login": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {
+              "d07bc61de8afb6bf7c0af030244470b0af7de621": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "login",
+                "headRefOid": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl up",
+          "caption": "Nothing new on origin/login: up always comes before a rewrite.",
+          "lines": [[0.5, "-"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.5,
+          "state": {
+            "origin": {
+              "login": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {
+              "d07bc61de8afb6bf7c0af030244470b0af7de621": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "login",
+                "headRefOid": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl rebase",
+          "caption": "The dry run lists the replay onto origin/main.",
+          "lines": [[0.4, "login rebased onto origin/main (dry-run)"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.4,
+          "state": {
+            "origin": {
+              "login": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {
+              "d07bc61de8afb6bf7c0af030244470b0af7de621": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "login",
+                "headRefOid": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl rebase --local --apply",
+          "caption": "Applied without fetching, so it does just what the list showed.",
+          "lines": [[0.0, "login rebased onto origin/main"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.1,
+          "state": {
+            "origin": {
+              "login": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {
+              "d07bc61de8afb6bf7c0af030244470b0af7de621": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "7406a9031ac14bbe7d2369e3363ca7360e2691f8"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "login",
+                "headRefOid": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl push",
+          "caption": "The branch was rewritten: a plain push only shows the force-push.",
+          "lines": [
+            [0.4, "origin Style the login form [login]"],
+            [0.4, "origin Add the login page [login]"],
+            [0.4, "local Style the login form [login]"],
+            [0.4, "local Add the login page [login]"],
+            [0.4, "local Document the setup"],
+            [0.4, "login pushed (dry-run)"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.5,
+          "state": {
+            "origin": {
+              "login": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {
+              "d07bc61de8afb6bf7c0af030244470b0af7de621": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "7406a9031ac14bbe7d2369e3363ca7360e2691f8"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "login",
+                "headRefOid": "d07bc61de8afb6bf7c0af030244470b0af7de621",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl push --apply",
+          "caption": "Force-pushed. Alice leads this turn; Bob will follow.",
+          "lines": [[1.9, "login pushed"]],
+          "frames": [
+            [
+              8.0,
+              {
+                "origin": {
+                  "login": "7406a9031ac14bbe7d2369e3363ca7360e2691f8",
+                  "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+                },
+                "checks": {
+                  "7406a9031ac14bbe7d2369e3363ca7360e2691f8": "PENDING"
+                },
+                "alice": {
+                  "head": "login",
+                  "tip": "7406a9031ac14bbe7d2369e3363ca7360e2691f8"
+                },
+                "bob": {
+                  "head": "login",
+                  "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "login",
+                    "headRefOid": "7406a9031ac14bbe7d2369e3363ca7360e2691f8",
+                    "checks": "running"
+                  }
+                ]
+              }
+            ],
+            [
+              16.9,
+              {
+                "origin": {
+                  "login": "7406a9031ac14bbe7d2369e3363ca7360e2691f8",
+                  "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+                },
+                "checks": {
+                  "7406a9031ac14bbe7d2369e3363ca7360e2691f8": "SUCCESS"
+                },
+                "alice": {
+                  "head": "login",
+                  "tip": "7406a9031ac14bbe7d2369e3363ca7360e2691f8"
+                },
+                "bob": {
+                  "head": "login",
+                  "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "login",
+                    "headRefOid": "7406a9031ac14bbe7d2369e3363ca7360e2691f8",
+                    "checks": "passed"
+                  }
+                ]
+              }
+            ]
+          ],
+          "rc": 0,
+          "secs": 1.9,
+          "state": {
+            "origin": {
+              "login": "7406a9031ac14bbe7d2369e3363ca7360e2691f8",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {
+              "7406a9031ac14bbe7d2369e3363ca7360e2691f8": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "7406a9031ac14bbe7d2369e3363ca7360e2691f8"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "d07bc61de8afb6bf7c0af030244470b0af7de621"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "login",
+                "headRefOid": "7406a9031ac14bbe7d2369e3363ca7360e2691f8",
+                "checks": "passed"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Follow the rewrite",
+      "steps": [
+        {
+          "who": "bob",
+          "cmd": "git commit -m \"Add the logout link\"",
+          "caption": "Bob, still on the old login, commits.",
+          "lines": [
+            [0.0, "[login cd08f36] Add the logout link [login]"],
+            [0.0, " 1 file changed, 1 insertion(+)"],
+            [0.0, " create mode 100644 logout.html"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.0,
+          "state": {
+            "origin": {
+              "login": "7406a9031ac14bbe7d2369e3363ca7360e2691f8",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {
+              "7406a9031ac14bbe7d2369e3363ca7360e2691f8": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "7406a9031ac14bbe7d2369e3363ca7360e2691f8"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "cd08f365b9eb5d2ab372e675384622b8771966b7"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "login",
+                "headRefOid": "7406a9031ac14bbe7d2369e3363ca7360e2691f8",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl push",
+          "caption": "Refused: origin/login was rewritten since his last up.",
+          "lines": [
+            [0.7, "origin 4d87446 Document the setup"],
+            [0.7, "origin 8dad166 Add the login page [login]"],
+            [0.7, "origin 7406a90 Style the login form [login]"],
+            [0.7, "login moved on origin since up, run up"]
+          ],
+          "frames": [],
+          "rc": 1,
+          "secs": 0.7,
+          "state": {
+            "origin": {
+              "login": "7406a9031ac14bbe7d2369e3363ca7360e2691f8",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {
+              "7406a9031ac14bbe7d2369e3363ca7360e2691f8": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "7406a9031ac14bbe7d2369e3363ca7360e2691f8"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "cd08f365b9eb5d2ab372e675384622b8771966b7"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "login",
+                "headRefOid": "7406a9031ac14bbe7d2369e3363ca7360e2691f8",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl rebase --onto branch --apply",
+          "caption": "He follows: his commit is replayed onto Alice's rewrite, not onto main.",
+          "lines": [[0.5, "login rebased onto origin/login"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.5,
+          "state": {
+            "origin": {
+              "login": "7406a9031ac14bbe7d2369e3363ca7360e2691f8",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {
+              "7406a9031ac14bbe7d2369e3363ca7360e2691f8": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "7406a9031ac14bbe7d2369e3363ca7360e2691f8"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "54663777bb8188a8296687e9856ed67742b3ebb6"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "login",
+                "headRefOid": "7406a9031ac14bbe7d2369e3363ca7360e2691f8",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl push",
+          "caption": "Now it is a fast-forward again.",
+          "lines": [[1.9, "login pushed"]],
+          "frames": [
+            [
+              6.2,
+              {
+                "origin": {
+                  "login": "54663777bb8188a8296687e9856ed67742b3ebb6",
+                  "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+                },
+                "checks": {
+                  "54663777bb8188a8296687e9856ed67742b3ebb6": "PENDING",
+                  "7406a9031ac14bbe7d2369e3363ca7360e2691f8": "SUCCESS"
+                },
+                "alice": {
+                  "head": "login",
+                  "tip": "7406a9031ac14bbe7d2369e3363ca7360e2691f8"
+                },
+                "bob": {
+                  "head": "login",
+                  "tip": "54663777bb8188a8296687e9856ed67742b3ebb6"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "login",
+                    "headRefOid": "54663777bb8188a8296687e9856ed67742b3ebb6",
+                    "checks": "running"
+                  }
+                ]
+              }
+            ],
+            [
+              13.5,
+              {
+                "origin": {
+                  "login": "54663777bb8188a8296687e9856ed67742b3ebb6",
+                  "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+                },
+                "checks": {
+                  "54663777bb8188a8296687e9856ed67742b3ebb6": "SUCCESS",
+                  "7406a9031ac14bbe7d2369e3363ca7360e2691f8": "SUCCESS"
+                },
+                "alice": {
+                  "head": "login",
+                  "tip": "7406a9031ac14bbe7d2369e3363ca7360e2691f8"
+                },
+                "bob": {
+                  "head": "login",
+                  "tip": "54663777bb8188a8296687e9856ed67742b3ebb6"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "login",
+                    "headRefOid": "54663777bb8188a8296687e9856ed67742b3ebb6",
+                    "checks": "passed"
+                  }
+                ]
+              }
+            ]
+          ],
+          "rc": 0,
+          "secs": 1.9,
+          "state": {
+            "origin": {
+              "login": "54663777bb8188a8296687e9856ed67742b3ebb6",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {
+              "54663777bb8188a8296687e9856ed67742b3ebb6": "SUCCESS",
+              "7406a9031ac14bbe7d2369e3363ca7360e2691f8": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "7406a9031ac14bbe7d2369e3363ca7360e2691f8"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "54663777bb8188a8296687e9856ed67742b3ebb6"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "login",
+                "headRefOid": "54663777bb8188a8296687e9856ed67742b3ebb6",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl up",
+          "caption": "Alice takes it.",
+          "lines": [[0.6, "5466377 Add the logout link [login]"], [0.6, "login up"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.7,
+          "state": {
+            "origin": {
+              "login": "54663777bb8188a8296687e9856ed67742b3ebb6",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {
+              "54663777bb8188a8296687e9856ed67742b3ebb6": "SUCCESS",
+              "7406a9031ac14bbe7d2369e3363ca7360e2691f8": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "54663777bb8188a8296687e9856ed67742b3ebb6"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "54663777bb8188a8296687e9856ed67742b3ebb6"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "login",
+                "headRefOid": "54663777bb8188a8296687e9856ed67742b3ebb6",
+                "checks": "passed"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Fix the past",
+      "steps": [
+        {
+          "who": "bob",
+          "cmd": "wl fixup",
+          "caption": "Bob spots a bug in Alice's page. Which commit does it fix?",
+          "lines": [
+            [0.0, "8dad166  # Add the login page [login]"],
+            [0.0, "7406a90  # Style the login form [login]"],
+            [0.0, "5466377  # Add the logout link [login]"]
+          ],
+          "frames": [],
+          "rc": 1,
+          "secs": 0.0,
+          "state": {
+            "origin": {
+              "login": "54663777bb8188a8296687e9856ed67742b3ebb6",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {
+              "54663777bb8188a8296687e9856ed67742b3ebb6": "SUCCESS",
+              "7406a9031ac14bbe7d2369e3363ca7360e2691f8": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "54663777bb8188a8296687e9856ed67742b3ebb6"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "54663777bb8188a8296687e9856ed67742b3ebb6"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "login",
+                "headRefOid": "54663777bb8188a8296687e9856ed67742b3ebb6",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl fixup 8dad166",
+          "caption": "His fix becomes a fixup! of that commit.",
+          "lines": [[0.1, "9e0aad0 fixup! Add the login page [login]"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.1,
+          "state": {
+            "origin": {
+              "login": "54663777bb8188a8296687e9856ed67742b3ebb6",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {
+              "54663777bb8188a8296687e9856ed67742b3ebb6": "SUCCESS",
+              "7406a9031ac14bbe7d2369e3363ca7360e2691f8": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "54663777bb8188a8296687e9856ed67742b3ebb6"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "9e0aad0f7279012e47ccb712e74d07f875edc558"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "login",
+                "headRefOid": "54663777bb8188a8296687e9856ed67742b3ebb6",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl amend 7406a90",
+          "caption": "He rewords his own commit with an amend!",
+          "lines": [[0.1, "0e962f4 amend! Style the login form [login]"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.1,
+          "state": {
+            "origin": {
+              "login": "54663777bb8188a8296687e9856ed67742b3ebb6",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {
+              "54663777bb8188a8296687e9856ed67742b3ebb6": "SUCCESS",
+              "7406a9031ac14bbe7d2369e3363ca7360e2691f8": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "54663777bb8188a8296687e9856ed67742b3ebb6"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "0e962f45b42b8a91f9473f4ab421d120844dbc9b"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "login",
+                "headRefOid": "54663777bb8188a8296687e9856ed67742b3ebb6",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl push",
+          "caption": "Both go up as plain commits.",
+          "lines": [[1.8, "login pushed"]],
+          "frames": [
+            [
+              6.2,
+              {
+                "origin": {
+                  "login": "0e962f45b42b8a91f9473f4ab421d120844dbc9b",
+                  "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+                },
+                "checks": {
+                  "0e962f45b42b8a91f9473f4ab421d120844dbc9b": "PENDING",
+                  "54663777bb8188a8296687e9856ed67742b3ebb6": "SUCCESS",
+                  "7406a9031ac14bbe7d2369e3363ca7360e2691f8": "SUCCESS"
+                },
+                "alice": {
+                  "head": "login",
+                  "tip": "54663777bb8188a8296687e9856ed67742b3ebb6"
+                },
+                "bob": {
+                  "head": "login",
+                  "tip": "0e962f45b42b8a91f9473f4ab421d120844dbc9b"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "login",
+                    "headRefOid": "0e962f45b42b8a91f9473f4ab421d120844dbc9b",
+                    "checks": "running"
+                  }
+                ]
+              }
+            ],
+            [
+              16.5,
+              {
+                "origin": {
+                  "login": "0e962f45b42b8a91f9473f4ab421d120844dbc9b",
+                  "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+                },
+                "checks": {
+                  "0e962f45b42b8a91f9473f4ab421d120844dbc9b": "PENDING",
+                  "54663777bb8188a8296687e9856ed67742b3ebb6": "SUCCESS",
+                  "7406a9031ac14bbe7d2369e3363ca7360e2691f8": "SUCCESS"
+                },
+                "alice": {
+                  "head": "login",
+                  "tip": "54663777bb8188a8296687e9856ed67742b3ebb6"
+                },
+                "bob": {
+                  "head": "login",
+                  "tip": "0e962f45b42b8a91f9473f4ab421d120844dbc9b"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "login",
+                    "headRefOid": "0e962f45b42b8a91f9473f4ab421d120844dbc9b",
+                    "checks": "passed"
+                  }
+                ]
+              }
+            ]
+          ],
+          "rc": 0,
+          "secs": 1.8,
+          "state": {
+            "origin": {
+              "login": "0e962f45b42b8a91f9473f4ab421d120844dbc9b",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {
+              "0e962f45b42b8a91f9473f4ab421d120844dbc9b": "PENDING",
+              "54663777bb8188a8296687e9856ed67742b3ebb6": "SUCCESS",
+              "7406a9031ac14bbe7d2369e3363ca7360e2691f8": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "54663777bb8188a8296687e9856ed67742b3ebb6"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "0e962f45b42b8a91f9473f4ab421d120844dbc9b"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "login",
+                "headRefOid": "0e962f45b42b8a91f9473f4ab421d120844dbc9b",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl up",
+          "caption": "Alice takes them.",
+          "lines": [
+            [0.7, "9e0aad0 fixup! Add the login page [login]"],
+            [0.7, "0e962f4 amend! Style the login form [login]"],
+            [0.7, "login up"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.7,
+          "state": {
+            "origin": {
+              "login": "0e962f45b42b8a91f9473f4ab421d120844dbc9b",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {
+              "0e962f45b42b8a91f9473f4ab421d120844dbc9b": "SUCCESS",
+              "54663777bb8188a8296687e9856ed67742b3ebb6": "SUCCESS",
+              "7406a9031ac14bbe7d2369e3363ca7360e2691f8": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "0e962f45b42b8a91f9473f4ab421d120844dbc9b"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "0e962f45b42b8a91f9473f4ab421d120844dbc9b"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "login",
+                "headRefOid": "0e962f45b42b8a91f9473f4ab421d120844dbc9b",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl ready",
+          "caption": "The dry run folds the fixups in a throwaway worktree.",
+          "lines": [
+            [0.9, "#1 https://github.com/enterprise-r/wl-katas-sandbox/pull/1"],
+            [0.9, "9e0aad0 fixup! Add the login page [login]"],
+            [0.9, "0e962f4 amend! Style the login form [login]"],
+            [1.0, "login ready (dry-run)"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 1.0,
+          "state": {
+            "origin": {
+              "login": "0e962f45b42b8a91f9473f4ab421d120844dbc9b",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {
+              "0e962f45b42b8a91f9473f4ab421d120844dbc9b": "SUCCESS",
+              "54663777bb8188a8296687e9856ed67742b3ebb6": "SUCCESS",
+              "7406a9031ac14bbe7d2369e3363ca7360e2691f8": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "0e962f45b42b8a91f9473f4ab421d120844dbc9b"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "0e962f45b42b8a91f9473f4ab421d120844dbc9b"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "login",
+                "headRefOid": "0e962f45b42b8a91f9473f4ab421d120844dbc9b",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl ready --apply",
+          "caption": "Folded, tagged, signed, force-pushed, and the PR is out of draft.",
+          "lines": [
+            [0.9, "#1 https://github.com/enterprise-r/wl-katas-sandbox/pull/1"],
+            [0.9, "9e0aad0 fixup! Add the login page [login]"],
+            [0.9, "0e962f4 amend! Style the login form [login]"],
+            [5.4, "login ready"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 5.4,
+          "state": {
+            "origin": {
+              "login": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {},
+            "alice": {
+              "head": "login",
+              "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "0e962f45b42b8a91f9473f4ab421d120844dbc9b"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "none"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Land",
+      "steps": [
+        {
+          "who": "alice",
+          "cmd": "wl checks --wait",
+          "caption": "CI passes on the folded tip.",
+          "lines": [
+            [12.3, "#1 https://github.com/enterprise-r/wl-katas-sandbox/pull/1 checks passed"]
+          ],
+          "frames": [
+            [
+              0.0,
+              {
+                "origin": {
+                  "login": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                  "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+                },
+                "checks": {
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "PENDING"
+                },
+                "alice": {
+                  "head": "login",
+                  "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+                },
+                "bob": {
+                  "head": "login",
+                  "tip": "0e962f45b42b8a91f9473f4ab421d120844dbc9b"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "OPEN",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "running"
+                  }
+                ]
+              }
+            ],
+            [
+              9.8,
+              {
+                "origin": {
+                  "login": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                  "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+                },
+                "checks": {
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "login",
+                  "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+                },
+                "bob": {
+                  "head": "login",
+                  "tip": "0e962f45b42b8a91f9473f4ab421d120844dbc9b"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "OPEN",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  }
+                ]
+              }
+            ]
+          ],
+          "rc": 0,
+          "secs": 12.6,
+          "state": {
+            "origin": {
+              "login": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "0e962f45b42b8a91f9473f4ab421d120844dbc9b"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl close",
+          "caption": "The dry run says what landing does.",
+          "lines": [[1.5, "login fast-forwarded (dry-run)"], [1.5, "login closed (dry-run)"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 1.5,
+          "state": {
+            "origin": {
+              "login": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+              "main": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "login",
+              "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "0e962f45b42b8a91f9473f4ab421d120844dbc9b"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "OPEN",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl close --apply",
+          "caption": "main fast-forwards to login. The PR shows merged, the branch is gone.",
+          "lines": [[3.0, "login fast-forwarded"], [4.7, "login closed"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 4.7,
+          "state": {
+            "origin": {
+              "main": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "main",
+              "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "bob": {
+              "head": "login",
+              "tip": "0e962f45b42b8a91f9473f4ab421d120844dbc9b"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl up",
+          "caption": "Bob's login has landed: up takes him back to main.",
+          "lines": [
+            [0.6, "4d87446 Document the setup"],
+            [0.6, "7c970a2 Add the login page [login]"],
+            [0.6, "3f84306 Style the login form for small screens [login]"],
+            [0.6, "2a110b2 Add the logout link [login]"],
+            [0.6, "login on main"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.7,
+          "state": {
+            "origin": {
+              "main": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "main",
+              "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "bob": {
+              "head": "main",
+              "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl prune --apply",
+          "caption": "prune deletes his leftover local login.",
+          "lines": [[0.9, "deleted login at 0e962f4"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.9,
+          "state": {
+            "origin": {
+              "main": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "main",
+              "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "bob": {
+              "head": "main",
+              "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Abandon",
+      "steps": [
+        {
+          "who": "bob",
+          "cmd": "wl branch dark-mode",
+          "caption": "Bob tries an idea.",
+          "lines": [[0.9, "dark-mode"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.9,
+          "state": {
+            "origin": {
+              "main": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "main",
+              "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "bob": {
+              "head": "dark-mode",
+              "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "git commit -m \"Add a dark mode\"",
+          "caption": "He commits it.",
+          "lines": [
+            [0.0, "[dark-mode faa3d9a] Add a dark mode [dark-mode]"],
+            [0.0, " 1 file changed, 1 insertion(+)"],
+            [0.0, " create mode 100644 dark.css"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.0,
+          "state": {
+            "origin": {
+              "main": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "main",
+              "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "bob": {
+              "head": "dark-mode",
+              "tip": "faa3d9ac7da49ea8c7c10cf877d2d1f8fe405756"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl push",
+          "caption": "And pushes it.",
+          "lines": [
+            [2.0, "remote: "],
+            [
+              2.0,
+              "remote: Create a pull request for 'dark-mode' on GitHub by visiting:        "
+            ],
+            [
+              2.0,
+              "remote:      https://github.com/enterprise-r/wl-katas-sandbox/pull/new/dark-mode        "
+            ],
+            [2.0, "remote: "],
+            [2.0, "dark-mode pushed"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 2.0,
+          "state": {
+            "origin": {
+              "dark-mode": "faa3d9ac7da49ea8c7c10cf877d2d1f8fe405756",
+              "main": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "main",
+              "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "bob": {
+              "head": "dark-mode",
+              "tip": "faa3d9ac7da49ea8c7c10cf877d2d1f8fe405756"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl close --no-merge",
+          "caption": "The theme does it already. The dry run lists the loss.",
+          "lines": [
+            [0.4, "lost faa3d9a Add a dark mode [dark-mode]"],
+            [0.9, "dark-mode closed (dry-run)"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.9,
+          "state": {
+            "origin": {
+              "dark-mode": "faa3d9ac7da49ea8c7c10cf877d2d1f8fe405756",
+              "main": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "main",
+              "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "bob": {
+              "head": "dark-mode",
+              "tip": "faa3d9ac7da49ea8c7c10cf877d2d1f8fe405756"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl close --no-merge --apply",
+          "caption": "Discarded, with its commits, and back to main.",
+          "lines": [[2.6, "dark-mode closed"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 2.6,
+          "state": {
+            "origin": {
+              "main": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "main",
+              "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "bob": {
+              "head": "main",
+              "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Sparring",
+      "steps": [
+        {
+          "who": "bob",
+          "cmd": "wl branch search",
+          "caption": "Bob opens search.",
+          "lines": [[0.8, "search"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.8,
+          "state": {
+            "origin": {
+              "main": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "main",
+              "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "bob": {
+              "head": "search",
+              "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "git commit -m \"Add the search box\"",
+          "caption": "He commits.",
+          "lines": [
+            [0.0, "[search 11cae93] Add the search box [search]"],
+            [0.0, " 1 file changed, 1 insertion(+)"],
+            [0.0, " create mode 100644 search.html"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.0,
+          "state": {
+            "origin": {
+              "main": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "main",
+              "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "bob": {
+              "head": "search",
+              "tip": "11cae93aa96cf041fe40b6cde579f08724603e28"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl push",
+          "caption": "And pushes.",
+          "lines": [
+            [1.9, "remote: "],
+            [1.9, "remote: Create a pull request for 'search' on GitHub by visiting:        "],
+            [
+              1.9,
+              "remote:      https://github.com/enterprise-r/wl-katas-sandbox/pull/new/search        "
+            ],
+            [1.9, "remote: "],
+            [1.9, "search pushed"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 1.9,
+          "state": {
+            "origin": {
+              "main": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+              "search": "11cae93aa96cf041fe40b6cde579f08724603e28"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "main",
+              "tip": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a"
+            },
+            "bob": {
+              "head": "search",
+              "tip": "11cae93aa96cf041fe40b6cde579f08724603e28"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl up search",
+          "caption": "Alice joins.",
+          "lines": [[0.6, "search joined"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.6,
+          "state": {
+            "origin": {
+              "main": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+              "search": "11cae93aa96cf041fe40b6cde579f08724603e28"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "search",
+              "tip": "11cae93aa96cf041fe40b6cde579f08724603e28"
+            },
+            "bob": {
+              "head": "search",
+              "tip": "11cae93aa96cf041fe40b6cde579f08724603e28"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "git commit -m \"Rank the results\"",
+          "caption": "She commits.",
+          "lines": [
+            [0.0, "[search fc895d4] Rank the results [search]"],
+            [0.0, " 1 file changed, 1 insertion(+)"],
+            [0.0, " create mode 100644 rank.js"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.0,
+          "state": {
+            "origin": {
+              "main": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+              "search": "11cae93aa96cf041fe40b6cde579f08724603e28"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "search",
+              "tip": "fc895d4832812af96ea8840808583fdcef1b87d1"
+            },
+            "bob": {
+              "head": "search",
+              "tip": "11cae93aa96cf041fe40b6cde579f08724603e28"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl push",
+          "caption": "And pushes.",
+          "lines": [[1.8, "search pushed"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 1.8,
+          "state": {
+            "origin": {
+              "main": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+              "search": "fc895d4832812af96ea8840808583fdcef1b87d1"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "search",
+              "tip": "fc895d4832812af96ea8840808583fdcef1b87d1"
+            },
+            "bob": {
+              "head": "search",
+              "tip": "11cae93aa96cf041fe40b6cde579f08724603e28"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "4d874468e14160cc85f3db22c8f3d7fce227c7bc"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "carol",
+          "cmd": "git pull -q && git commit -qm \"Note the login\" && git push -q origin main",
+          "caption": "Main moves.",
+          "lines": [],
+          "frames": [],
+          "rc": 0,
+          "secs": 2.0,
+          "state": {
+            "origin": {
+              "main": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837",
+              "search": "fc895d4832812af96ea8840808583fdcef1b87d1"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "search",
+              "tip": "fc895d4832812af96ea8840808583fdcef1b87d1"
+            },
+            "bob": {
+              "head": "search",
+              "tip": "11cae93aa96cf041fe40b6cde579f08724603e28"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl up",
+          "caption": "Bob takes Alice's commit.",
+          "lines": [[0.7, "fc895d4 Rank the results [search]"], [0.7, "search up"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.7,
+          "state": {
+            "origin": {
+              "main": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837",
+              "search": "fc895d4832812af96ea8840808583fdcef1b87d1"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "search",
+              "tip": "fc895d4832812af96ea8840808583fdcef1b87d1"
+            },
+            "bob": {
+              "head": "search",
+              "tip": "fc895d4832812af96ea8840808583fdcef1b87d1"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl rebase --local --apply",
+          "caption": "He leads the replay onto main.",
+          "lines": [[0.0, "search rebased onto origin/main"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.1,
+          "state": {
+            "origin": {
+              "main": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837",
+              "search": "fc895d4832812af96ea8840808583fdcef1b87d1"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "search",
+              "tip": "fc895d4832812af96ea8840808583fdcef1b87d1"
+            },
+            "bob": {
+              "head": "search",
+              "tip": "22e3aa67f839a8bbf9aae0504462a030b1db117f"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl push --apply",
+          "caption": "And force-pushes it.",
+          "lines": [[1.9, "search pushed"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 1.9,
+          "state": {
+            "origin": {
+              "main": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837",
+              "search": "22e3aa67f839a8bbf9aae0504462a030b1db117f"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "search",
+              "tip": "fc895d4832812af96ea8840808583fdcef1b87d1"
+            },
+            "bob": {
+              "head": "search",
+              "tip": "22e3aa67f839a8bbf9aae0504462a030b1db117f"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "git commit -m \"Break ties by date\"",
+          "caption": "Alice had kept working.",
+          "lines": [
+            [0.0, "[search 9aefecd] Break ties by date [search]"],
+            [0.0, " 1 file changed, 1 insertion(+), 1 deletion(-)"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.0,
+          "state": {
+            "origin": {
+              "main": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837",
+              "search": "22e3aa67f839a8bbf9aae0504462a030b1db117f"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "search",
+              "tip": "9aefecdcaa906cc528130d67b5d0e0da824d6737"
+            },
+            "bob": {
+              "head": "search",
+              "tip": "22e3aa67f839a8bbf9aae0504462a030b1db117f"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl rebase --onto branch --apply",
+          "caption": "She follows Bob's rewrite.",
+          "lines": [[0.7, "search rebased onto origin/search"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.7,
+          "state": {
+            "origin": {
+              "main": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837",
+              "search": "22e3aa67f839a8bbf9aae0504462a030b1db117f"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "search",
+              "tip": "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed"
+            },
+            "bob": {
+              "head": "search",
+              "tip": "22e3aa67f839a8bbf9aae0504462a030b1db117f"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl push",
+          "caption": "And pushes, a fast-forward.",
+          "lines": [[1.8, "search pushed"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 1.8,
+          "state": {
+            "origin": {
+              "main": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837",
+              "search": "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed"
+            },
+            "checks": {
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "search",
+              "tip": "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed"
+            },
+            "bob": {
+              "head": "search",
+              "tip": "22e3aa67f839a8bbf9aae0504462a030b1db117f"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl pr --apply",
+          "caption": "She opens the pull request.",
+          "lines": [
+            [3.0, "https://github.com/enterprise-r/wl-katas-sandbox/pull/2"],
+            [3.0, "search opened as a draft"]
+          ],
+          "frames": [
+            [
+              4.5,
+              {
+                "origin": {
+                  "main": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837",
+                  "search": "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed"
+                },
+                "checks": {
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "search",
+                  "tip": "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed"
+                },
+                "bob": {
+                  "head": "search",
+                  "tip": "22e3aa67f839a8bbf9aae0504462a030b1db117f"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "search",
+                    "headRefOid": "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed",
+                    "checks": "running"
+                  }
+                ]
+              }
+            ],
+            [
+              6.0,
+              {
+                "origin": {
+                  "main": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837",
+                  "search": "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed"
+                },
+                "checks": {
+                  "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed": "PENDING",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "search",
+                  "tip": "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed"
+                },
+                "bob": {
+                  "head": "search",
+                  "tip": "22e3aa67f839a8bbf9aae0504462a030b1db117f"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "search",
+                    "headRefOid": "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed",
+                    "checks": "running"
+                  }
+                ]
+              }
+            ],
+            [
+              13.6,
+              {
+                "origin": {
+                  "main": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837",
+                  "search": "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed"
+                },
+                "checks": {
+                  "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed": "PENDING",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "search",
+                  "tip": "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed"
+                },
+                "bob": {
+                  "head": "search",
+                  "tip": "22e3aa67f839a8bbf9aae0504462a030b1db117f"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "search",
+                    "headRefOid": "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed",
+                    "checks": "passed"
+                  }
+                ]
+              }
+            ]
+          ],
+          "rc": 0,
+          "secs": 3.0,
+          "state": {
+            "origin": {
+              "main": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837",
+              "search": "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed"
+            },
+            "checks": {
+              "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed": "PENDING",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "search",
+              "tip": "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed"
+            },
+            "bob": {
+              "head": "search",
+              "tip": "22e3aa67f839a8bbf9aae0504462a030b1db117f"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "search",
+                "headRefOid": "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl fixup 296e71e",
+          "caption": "Alice gives Bob's search box a placeholder, as a fixup of his commit.",
+          "lines": [[0.1, "87a790e fixup! Add the search box [search]"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.1,
+          "state": {
+            "origin": {
+              "main": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837",
+              "search": "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed"
+            },
+            "checks": {
+              "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed": "SUCCESS",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "search",
+              "tip": "87a790e62a53847b2b35499e7975aa0e2bb3695d"
+            },
+            "bob": {
+              "head": "search",
+              "tip": "22e3aa67f839a8bbf9aae0504462a030b1db117f"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "search",
+                "headRefOid": "ad5eb3fd43a46fc483e0b04b6c38e5636379dfed",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl ready --apply",
+          "caption": "She leads the next turn: ready folds the fixup and force-pushes.",
+          "lines": [
+            [1.0, "#2 https://github.com/enterprise-r/wl-katas-sandbox/pull/2"],
+            [1.0, "87a790e fixup! Add the search box [search]"],
+            [5.5, "search ready"]
+          ],
+          "frames": [
+            [
+              13.2,
+              {
+                "origin": {
+                  "main": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837",
+                  "search": "52c3d72088376487fff257020608672531da3d87"
+                },
+                "checks": {
+                  "52c3d72088376487fff257020608672531da3d87": "PENDING",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "search",
+                  "tip": "52c3d72088376487fff257020608672531da3d87"
+                },
+                "bob": {
+                  "head": "search",
+                  "tip": "22e3aa67f839a8bbf9aae0504462a030b1db117f"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "OPEN",
+                    "isDraft": false,
+                    "headRefName": "search",
+                    "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                    "checks": "running"
+                  }
+                ]
+              }
+            ],
+            [
+              16.1,
+              {
+                "origin": {
+                  "main": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837",
+                  "search": "52c3d72088376487fff257020608672531da3d87"
+                },
+                "checks": {
+                  "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "search",
+                  "tip": "52c3d72088376487fff257020608672531da3d87"
+                },
+                "bob": {
+                  "head": "search",
+                  "tip": "22e3aa67f839a8bbf9aae0504462a030b1db117f"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "OPEN",
+                    "isDraft": false,
+                    "headRefName": "search",
+                    "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                    "checks": "passed"
+                  }
+                ]
+              }
+            ]
+          ],
+          "rc": 0,
+          "secs": 5.5,
+          "state": {
+            "origin": {
+              "main": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837",
+              "search": "52c3d72088376487fff257020608672531da3d87"
+            },
+            "checks": {
+              "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "search",
+              "tip": "52c3d72088376487fff257020608672531da3d87"
+            },
+            "bob": {
+              "head": "search",
+              "tip": "22e3aa67f839a8bbf9aae0504462a030b1db117f"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "OPEN",
+                "isDraft": false,
+                "headRefName": "search",
+                "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl up --apply",
+          "caption": "Bob had nothing unpushed: he follows by resetting to origin/search.",
+          "lines": [
+            [0.7, "local 22e3aa6 Rank the results [search]"],
+            [0.7, "local 296e71e Add the search box [search]"],
+            [0.7, "11c6806 Add the search box [search]"],
+            [0.7, "38f3509 Rank the results [search]"],
+            [0.7, "52c3d72 Break ties by date [search]"],
+            [0.7, "search reset"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.7,
+          "state": {
+            "origin": {
+              "main": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837",
+              "search": "52c3d72088376487fff257020608672531da3d87"
+            },
+            "checks": {
+              "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "search",
+              "tip": "52c3d72088376487fff257020608672531da3d87"
+            },
+            "bob": {
+              "head": "search",
+              "tip": "52c3d72088376487fff257020608672531da3d87"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "OPEN",
+                "isDraft": false,
+                "headRefName": "search",
+                "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl checks --wait",
+          "caption": "Checks pass.",
+          "lines": [
+            [0.6, "#2 https://github.com/enterprise-r/wl-katas-sandbox/pull/2 checks passed"]
+          ],
+          "frames": [
+            [
+              0.0,
+              {
+                "origin": {
+                  "main": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837",
+                  "search": "52c3d72088376487fff257020608672531da3d87"
+                },
+                "checks": {
+                  "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "search",
+                  "tip": "52c3d72088376487fff257020608672531da3d87"
+                },
+                "bob": {
+                  "head": "search",
+                  "tip": "52c3d72088376487fff257020608672531da3d87"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "OPEN",
+                    "isDraft": false,
+                    "headRefName": "search",
+                    "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                    "checks": "passed"
+                  }
+                ]
+              }
+            ]
+          ],
+          "rc": 0,
+          "secs": 1.5,
+          "state": {
+            "origin": {
+              "main": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837",
+              "search": "52c3d72088376487fff257020608672531da3d87"
+            },
+            "checks": {
+              "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "search",
+              "tip": "52c3d72088376487fff257020608672531da3d87"
+            },
+            "bob": {
+              "head": "search",
+              "tip": "52c3d72088376487fff257020608672531da3d87"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "OPEN",
+                "isDraft": false,
+                "headRefName": "search",
+                "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl close --apply",
+          "caption": "Bob lands it.",
+          "lines": [[3.3, "search fast-forwarded"], [5.0, "search closed"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 5.0,
+          "state": {
+            "origin": {
+              "main": "52c3d72088376487fff257020608672531da3d87"
+            },
+            "checks": {
+              "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "search",
+              "tip": "52c3d72088376487fff257020608672531da3d87"
+            },
+            "bob": {
+              "head": "main",
+              "tip": "52c3d72088376487fff257020608672531da3d87"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "search",
+                "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl up",
+          "caption": "Alice is back on main, with search on it.",
+          "lines": [
+            [0.4, "e338d11 Note the login"],
+            [0.4, "11c6806 Add the search box [search]"],
+            [0.4, "38f3509 Rank the results [search]"],
+            [0.4, "52c3d72 Break ties by date [search]"],
+            [0.4, "search on main"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.5,
+          "state": {
+            "origin": {
+              "main": "52c3d72088376487fff257020608672531da3d87"
+            },
+            "checks": {
+              "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "main",
+              "tip": "52c3d72088376487fff257020608672531da3d87"
+            },
+            "bob": {
+              "head": "main",
+              "tip": "52c3d72088376487fff257020608672531da3d87"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "search",
+                "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                "checks": "passed"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Green streak",
+      "steps": [
+        {
+          "who": "alice",
+          "cmd": "wl branch profile",
+          "caption": "Alice opens profile.",
+          "lines": [[0.9, "profile"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.9,
+          "state": {
+            "origin": {
+              "main": "52c3d72088376487fff257020608672531da3d87"
+            },
+            "checks": {
+              "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "profile",
+              "tip": "52c3d72088376487fff257020608672531da3d87"
+            },
+            "bob": {
+              "head": "main",
+              "tip": "52c3d72088376487fff257020608672531da3d87"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "search",
+                "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "git commit -m \"Add the profile page\"",
+          "caption": "She commits the page.",
+          "lines": [
+            [0.0, "[profile 31f8f0f] Add the profile page [profile]"],
+            [0.0, " 1 file changed, 1 insertion(+)"],
+            [0.0, " create mode 100644 profile.html"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.0,
+          "state": {
+            "origin": {
+              "main": "52c3d72088376487fff257020608672531da3d87"
+            },
+            "checks": {
+              "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "profile",
+              "tip": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58"
+            },
+            "bob": {
+              "head": "main",
+              "tip": "52c3d72088376487fff257020608672531da3d87"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "search",
+                "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl push",
+          "caption": "And pushes it.",
+          "lines": [
+            [1.8, "remote: "],
+            [
+              1.8,
+              "remote: Create a pull request for 'profile' on GitHub by visiting:        "
+            ],
+            [
+              1.8,
+              "remote:      https://github.com/enterprise-r/wl-katas-sandbox/pull/new/profile        "
+            ],
+            [1.8, "remote: "],
+            [1.9, "profile pushed"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 1.9,
+          "state": {
+            "origin": {
+              "main": "52c3d72088376487fff257020608672531da3d87",
+              "profile": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58"
+            },
+            "checks": {
+              "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "profile",
+              "tip": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58"
+            },
+            "bob": {
+              "head": "main",
+              "tip": "52c3d72088376487fff257020608672531da3d87"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "search",
+                "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl up profile",
+          "caption": "Bob joins.",
+          "lines": [[0.6, "profile joined"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.6,
+          "state": {
+            "origin": {
+              "main": "52c3d72088376487fff257020608672531da3d87",
+              "profile": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58"
+            },
+            "checks": {
+              "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "profile",
+              "tip": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58"
+            },
+            "bob": {
+              "head": "profile",
+              "tip": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "search",
+                "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "git commit -m \"Show the avatar\"",
+          "caption": "He adds the avatar.",
+          "lines": [
+            [0.0, "[profile 47df640] Show the avatar [profile]"],
+            [0.0, " 1 file changed, 1 insertion(+)"],
+            [0.0, " create mode 100644 avatar.css"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.0,
+          "state": {
+            "origin": {
+              "main": "52c3d72088376487fff257020608672531da3d87",
+              "profile": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58"
+            },
+            "checks": {
+              "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "profile",
+              "tip": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58"
+            },
+            "bob": {
+              "head": "profile",
+              "tip": "47df640483bf162ecaf9ae44a979549fd4f2113f"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "search",
+                "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "git commit -m \"Edit the bio\"",
+          "caption": "And the bio, in a commit of its own.",
+          "lines": [
+            [0.0, "[profile c3587e3] Edit the bio [profile]"],
+            [0.0, " 1 file changed, 1 insertion(+)"],
+            [0.0, " create mode 100644 bio.js"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.0,
+          "state": {
+            "origin": {
+              "main": "52c3d72088376487fff257020608672531da3d87",
+              "profile": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58"
+            },
+            "checks": {
+              "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "profile",
+              "tip": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58"
+            },
+            "bob": {
+              "head": "profile",
+              "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "search",
+                "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl push",
+          "caption": "He pushes both.",
+          "lines": [[1.8, "profile pushed"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 1.8,
+          "state": {
+            "origin": {
+              "main": "52c3d72088376487fff257020608672531da3d87",
+              "profile": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "checks": {
+              "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "profile",
+              "tip": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58"
+            },
+            "bob": {
+              "head": "profile",
+              "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "search",
+                "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl pr --apply",
+          "caption": "And opens the pull request.",
+          "lines": [
+            [2.8, "https://github.com/enterprise-r/wl-katas-sandbox/pull/3"],
+            [2.8, "profile opened as a draft"]
+          ],
+          "frames": [
+            [
+              5.9,
+              {
+                "origin": {
+                  "main": "52c3d72088376487fff257020608672531da3d87",
+                  "profile": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "checks": {
+                  "c3587e38e9996635f0e2cec89702a6e1f5fd75ba": "PENDING",
+                  "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "profile",
+                  "tip": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58"
+                },
+                "bob": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "search",
+                    "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 3,
+                    "title": "profile",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "profile",
+                    "headRefOid": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba",
+                    "checks": "running"
+                  }
+                ]
+              }
+            ],
+            [
+              16.9,
+              {
+                "origin": {
+                  "main": "52c3d72088376487fff257020608672531da3d87",
+                  "profile": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "checks": {
+                  "c3587e38e9996635f0e2cec89702a6e1f5fd75ba": "SUCCESS",
+                  "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "profile",
+                  "tip": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58"
+                },
+                "bob": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "search",
+                    "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 3,
+                    "title": "profile",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "profile",
+                    "headRefOid": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba",
+                    "checks": "passed"
+                  }
+                ]
+              }
+            ]
+          ],
+          "rc": 0,
+          "secs": 2.9,
+          "state": {
+            "origin": {
+              "main": "52c3d72088376487fff257020608672531da3d87",
+              "profile": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "checks": {
+              "c3587e38e9996635f0e2cec89702a6e1f5fd75ba": "SUCCESS",
+              "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "profile",
+              "tip": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58"
+            },
+            "bob": {
+              "head": "profile",
+              "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "search",
+                "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                "checks": "passed"
+              },
+              {
+                "number": 3,
+                "title": "profile",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "profile",
+                "headRefOid": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl up",
+          "caption": "Alice takes Bob's commits.",
+          "lines": [
+            [0.6, "47df640 Show the avatar [profile]"],
+            [0.6, "c3587e3 Edit the bio [profile]"],
+            [0.6, "profile up"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.6,
+          "state": {
+            "origin": {
+              "main": "52c3d72088376487fff257020608672531da3d87",
+              "profile": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "checks": {
+              "c3587e38e9996635f0e2cec89702a6e1f5fd75ba": "SUCCESS",
+              "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "profile",
+              "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "bob": {
+              "head": "profile",
+              "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "search",
+                "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                "checks": "passed"
+              },
+              {
+                "number": 3,
+                "title": "profile",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "profile",
+                "headRefOid": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl ready --individual",
+          "caption": "Three commits: the dry run lists a stop at each one.",
+          "lines": [
+            [0.9, "#3 https://github.com/enterprise-r/wl-katas-sandbox/pull/3"],
+            [1.3, "step Add the profile page [profile]"],
+            [1.3, "step Show the avatar [profile]"],
+            [1.3, "profile ready (dry-run)"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 1.3,
+          "state": {
+            "origin": {
+              "main": "52c3d72088376487fff257020608672531da3d87",
+              "profile": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "checks": {
+              "c3587e38e9996635f0e2cec89702a6e1f5fd75ba": "SUCCESS",
+              "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "profile",
+              "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "bob": {
+              "head": "profile",
+              "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "search",
+                "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                "checks": "passed"
+              },
+              {
+                "number": 3,
+                "title": "profile",
+                "state": "OPEN",
+                "isDraft": true,
+                "headRefName": "profile",
+                "headRefOid": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl ready --individual --apply",
+          "caption": "The pull request stops at every commit, and CI runs on each in turn.",
+          "lines": [
+            [0.9, "#3 https://github.com/enterprise-r/wl-katas-sandbox/pull/3"],
+            [1.9, "step Add the profile page [profile]"],
+            [19.3, "step Show the avatar [profile]"],
+            [51.6, "profile ready"]
+          ],
+          "frames": [
+            [
+              0.0,
+              {
+                "origin": {
+                  "main": "52c3d72088376487fff257020608672531da3d87",
+                  "profile": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "checks": {
+                  "c3587e38e9996635f0e2cec89702a6e1f5fd75ba": "SUCCESS",
+                  "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "bob": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "search",
+                    "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 3,
+                    "title": "profile",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "profile",
+                    "headRefOid": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba",
+                    "checks": "passed"
+                  }
+                ]
+              }
+            ],
+            [
+              3.1,
+              {
+                "origin": {
+                  "main": "52c3d72088376487fff257020608672531da3d87",
+                  "profile": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58"
+                },
+                "checks": {
+                  "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "bob": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "search",
+                    "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 3,
+                    "title": "profile",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "profile",
+                    "headRefOid": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58",
+                    "checks": "none"
+                  }
+                ]
+              }
+            ],
+            [
+              7.8,
+              {
+                "origin": {
+                  "main": "52c3d72088376487fff257020608672531da3d87",
+                  "profile": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58"
+                },
+                "checks": {
+                  "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58": "PENDING",
+                  "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "bob": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "search",
+                    "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 3,
+                    "title": "profile",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "profile",
+                    "headRefOid": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58",
+                    "checks": "running"
+                  }
+                ]
+              }
+            ],
+            [
+              17.5,
+              {
+                "origin": {
+                  "main": "52c3d72088376487fff257020608672531da3d87",
+                  "profile": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58"
+                },
+                "checks": {
+                  "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58": "PENDING",
+                  "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "bob": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "search",
+                    "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 3,
+                    "title": "profile",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "profile",
+                    "headRefOid": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58",
+                    "checks": "passed"
+                  }
+                ]
+              }
+            ],
+            [
+              19.1,
+              {
+                "origin": {
+                  "main": "52c3d72088376487fff257020608672531da3d87",
+                  "profile": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58"
+                },
+                "checks": {
+                  "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58": "SUCCESS",
+                  "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "bob": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "search",
+                    "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 3,
+                    "title": "profile",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "profile",
+                    "headRefOid": "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58",
+                    "checks": "passed"
+                  }
+                ]
+              }
+            ],
+            [
+              20.6,
+              {
+                "origin": {
+                  "main": "52c3d72088376487fff257020608672531da3d87",
+                  "profile": "47df640483bf162ecaf9ae44a979549fd4f2113f"
+                },
+                "checks": {
+                  "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58": "SUCCESS",
+                  "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "bob": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "search",
+                    "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 3,
+                    "title": "profile",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "profile",
+                    "headRefOid": "47df640483bf162ecaf9ae44a979549fd4f2113f",
+                    "checks": "none"
+                  }
+                ]
+              }
+            ],
+            [
+              25.3,
+              {
+                "origin": {
+                  "main": "52c3d72088376487fff257020608672531da3d87",
+                  "profile": "47df640483bf162ecaf9ae44a979549fd4f2113f"
+                },
+                "checks": {
+                  "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58": "SUCCESS",
+                  "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "bob": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "search",
+                    "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 3,
+                    "title": "profile",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "profile",
+                    "headRefOid": "47df640483bf162ecaf9ae44a979549fd4f2113f",
+                    "checks": "running"
+                  }
+                ]
+              }
+            ],
+            [
+              26.9,
+              {
+                "origin": {
+                  "main": "52c3d72088376487fff257020608672531da3d87",
+                  "profile": "47df640483bf162ecaf9ae44a979549fd4f2113f"
+                },
+                "checks": {
+                  "47df640483bf162ecaf9ae44a979549fd4f2113f": "PENDING",
+                  "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58": "SUCCESS",
+                  "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "bob": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "search",
+                    "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 3,
+                    "title": "profile",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "profile",
+                    "headRefOid": "47df640483bf162ecaf9ae44a979549fd4f2113f",
+                    "checks": "running"
+                  }
+                ]
+              }
+            ],
+            [
+              37.1,
+              {
+                "origin": {
+                  "main": "52c3d72088376487fff257020608672531da3d87",
+                  "profile": "47df640483bf162ecaf9ae44a979549fd4f2113f"
+                },
+                "checks": {
+                  "47df640483bf162ecaf9ae44a979549fd4f2113f": "SUCCESS",
+                  "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58": "SUCCESS",
+                  "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "bob": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "search",
+                    "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 3,
+                    "title": "profile",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "profile",
+                    "headRefOid": "47df640483bf162ecaf9ae44a979549fd4f2113f",
+                    "checks": "passed"
+                  }
+                ]
+              }
+            ],
+            [
+              48.7,
+              {
+                "origin": {
+                  "main": "52c3d72088376487fff257020608672531da3d87",
+                  "profile": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "checks": {
+                  "c3587e38e9996635f0e2cec89702a6e1f5fd75ba": "SUCCESS",
+                  "47df640483bf162ecaf9ae44a979549fd4f2113f": "SUCCESS",
+                  "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58": "SUCCESS",
+                  "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "bob": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "search",
+                    "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 3,
+                    "title": "profile",
+                    "state": "OPEN",
+                    "isDraft": true,
+                    "headRefName": "profile",
+                    "headRefOid": "47df640483bf162ecaf9ae44a979549fd4f2113f",
+                    "checks": "passed"
+                  }
+                ]
+              }
+            ],
+            [
+              50.2,
+              {
+                "origin": {
+                  "main": "52c3d72088376487fff257020608672531da3d87",
+                  "profile": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "checks": {
+                  "c3587e38e9996635f0e2cec89702a6e1f5fd75ba": "SUCCESS",
+                  "47df640483bf162ecaf9ae44a979549fd4f2113f": "SUCCESS",
+                  "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58": "SUCCESS",
+                  "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "bob": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "search",
+                    "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 3,
+                    "title": "profile",
+                    "state": "OPEN",
+                    "isDraft": false,
+                    "headRefName": "profile",
+                    "headRefOid": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba",
+                    "checks": "passed"
+                  }
+                ]
+              }
+            ]
+          ],
+          "rc": 0,
+          "secs": 51.7,
+          "state": {
+            "origin": {
+              "main": "52c3d72088376487fff257020608672531da3d87",
+              "profile": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "checks": {
+              "c3587e38e9996635f0e2cec89702a6e1f5fd75ba": "SUCCESS",
+              "47df640483bf162ecaf9ae44a979549fd4f2113f": "SUCCESS",
+              "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58": "SUCCESS",
+              "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "profile",
+              "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "bob": {
+              "head": "profile",
+              "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "search",
+                "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                "checks": "passed"
+              },
+              {
+                "number": 3,
+                "title": "profile",
+                "state": "OPEN",
+                "isDraft": false,
+                "headRefName": "profile",
+                "headRefOid": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl checks --wait",
+          "caption": "Bob watches the tip pass.",
+          "lines": [
+            [0.5, "#3 https://github.com/enterprise-r/wl-katas-sandbox/pull/3 checks passed"]
+          ],
+          "frames": [
+            [
+              0.0,
+              {
+                "origin": {
+                  "main": "52c3d72088376487fff257020608672531da3d87",
+                  "profile": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "checks": {
+                  "c3587e38e9996635f0e2cec89702a6e1f5fd75ba": "SUCCESS",
+                  "47df640483bf162ecaf9ae44a979549fd4f2113f": "SUCCESS",
+                  "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58": "SUCCESS",
+                  "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "bob": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "search",
+                    "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 3,
+                    "title": "profile",
+                    "state": "OPEN",
+                    "isDraft": false,
+                    "headRefName": "profile",
+                    "headRefOid": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba",
+                    "checks": "passed"
+                  }
+                ]
+              }
+            ],
+            [
+              9.0,
+              {
+                "origin": {
+                  "main": "52c3d72088376487fff257020608672531da3d87",
+                  "profile": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "checks": {
+                  "c3587e38e9996635f0e2cec89702a6e1f5fd75ba": "PENDING",
+                  "47df640483bf162ecaf9ae44a979549fd4f2113f": "SUCCESS",
+                  "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58": "SUCCESS",
+                  "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "bob": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "search",
+                    "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 3,
+                    "title": "profile",
+                    "state": "OPEN",
+                    "isDraft": false,
+                    "headRefName": "profile",
+                    "headRefOid": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba",
+                    "checks": "running"
+                  }
+                ]
+              }
+            ],
+            [
+              13.8,
+              {
+                "origin": {
+                  "main": "52c3d72088376487fff257020608672531da3d87",
+                  "profile": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "checks": {
+                  "c3587e38e9996635f0e2cec89702a6e1f5fd75ba": "SUCCESS",
+                  "47df640483bf162ecaf9ae44a979549fd4f2113f": "SUCCESS",
+                  "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58": "SUCCESS",
+                  "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+                  "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+                },
+                "alice": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "bob": {
+                  "head": "profile",
+                  "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+                },
+                "carol": {
+                  "head": "main",
+                  "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+                },
+                "prs": [
+                  {
+                    "number": 1,
+                    "title": "login",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "login",
+                    "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 2,
+                    "title": "search",
+                    "state": "MERGED",
+                    "isDraft": false,
+                    "headRefName": "search",
+                    "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                    "checks": "passed"
+                  },
+                  {
+                    "number": 3,
+                    "title": "profile",
+                    "state": "OPEN",
+                    "isDraft": false,
+                    "headRefName": "profile",
+                    "headRefOid": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba",
+                    "checks": "passed"
+                  }
+                ]
+              }
+            ]
+          ],
+          "rc": 0,
+          "secs": 1.4,
+          "state": {
+            "origin": {
+              "main": "52c3d72088376487fff257020608672531da3d87",
+              "profile": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "checks": {
+              "c3587e38e9996635f0e2cec89702a6e1f5fd75ba": "SUCCESS",
+              "47df640483bf162ecaf9ae44a979549fd4f2113f": "SUCCESS",
+              "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58": "SUCCESS",
+              "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "profile",
+              "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "bob": {
+              "head": "profile",
+              "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "search",
+                "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                "checks": "passed"
+              },
+              {
+                "number": 3,
+                "title": "profile",
+                "state": "OPEN",
+                "isDraft": false,
+                "headRefName": "profile",
+                "headRefOid": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "bob",
+          "cmd": "wl close --apply",
+          "caption": "He lands it: every commit on main has passed CI.",
+          "lines": [[3.3, "profile fast-forwarded"], [5.0, "profile closed"]],
+          "frames": [],
+          "rc": 0,
+          "secs": 5.0,
+          "state": {
+            "origin": {
+              "main": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "checks": {
+              "c3587e38e9996635f0e2cec89702a6e1f5fd75ba": "SUCCESS",
+              "47df640483bf162ecaf9ae44a979549fd4f2113f": "SUCCESS",
+              "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58": "SUCCESS",
+              "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "profile",
+              "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "bob": {
+              "head": "main",
+              "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "search",
+                "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                "checks": "passed"
+              },
+              {
+                "number": 3,
+                "title": "profile",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "profile",
+                "headRefOid": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba",
+                "checks": "passed"
+              }
+            ]
+          }
+        },
+        {
+          "who": "alice",
+          "cmd": "wl up",
+          "caption": "Alice is back on main, the streak with her.",
+          "lines": [
+            [0.5, "31f8f0f Add the profile page [profile]"],
+            [0.5, "47df640 Show the avatar [profile]"],
+            [0.5, "c3587e3 Edit the bio [profile]"],
+            [0.5, "profile on main"]
+          ],
+          "frames": [],
+          "rc": 0,
+          "secs": 0.5,
+          "state": {
+            "origin": {
+              "main": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "checks": {
+              "c3587e38e9996635f0e2cec89702a6e1f5fd75ba": "SUCCESS",
+              "47df640483bf162ecaf9ae44a979549fd4f2113f": "SUCCESS",
+              "31f8f0f1ce3f64280d00ee6f562d5b7d532a3e58": "SUCCESS",
+              "52c3d72088376487fff257020608672531da3d87": "SUCCESS",
+              "2a110b2c738623dfecc8f0cc8a85095eb0efd54a": "SUCCESS"
+            },
+            "alice": {
+              "head": "main",
+              "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "bob": {
+              "head": "main",
+              "tip": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba"
+            },
+            "carol": {
+              "head": "main",
+              "tip": "e338d1141eab51ebd6f3e6b0688e1d5a1a32e837"
+            },
+            "prs": [
+              {
+                "number": 1,
+                "title": "login",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "login",
+                "headRefOid": "2a110b2c738623dfecc8f0cc8a85095eb0efd54a",
+                "checks": "passed"
+              },
+              {
+                "number": 2,
+                "title": "search",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "search",
+                "headRefOid": "52c3d72088376487fff257020608672531da3d87",
+                "checks": "passed"
+              },
+              {
+                "number": 3,
+                "title": "profile",
+                "state": "MERGED",
+                "isDraft": false,
+                "headRefName": "profile",
+                "headRefOid": "c3587e38e9996635f0e2cec89702a6e1f5fd75ba",
+                "checks": "passed"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

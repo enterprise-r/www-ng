@@ -1,0 +1,17 @@
+---
+import { postBySlug, postHref } from "../../blog";
+const post = postBySlug("wl-dojo");
+const page = {
+  title: `${post.title} · enterprise-R`,
+  description: post.description,
+};
+
+import Base from "../../layouts/Base.astro";
+import WlKatas from "../../components/WlKatas.astro";
+import "../../styles/blog-embed.css";
+---
+<Base title={page.title} description={page.description} trail={[{ href: postHref(post), label: post.title }]}>
+  <main class="blog-embed">
+    <WlKatas />
+  </main>
+</Base>
