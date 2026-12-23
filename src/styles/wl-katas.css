@@ -513,14 +513,16 @@
   opacity: 1;
   visibility: visible;
 }
-.wk-slide h2 {
+.wk-slide :is(h1, h2) {
   margin: 0;
   font: clamp(1.8rem, 4vw, 3rem) var(--r-font-heading);
   color: var(--ui-fg-bright);
 }
-.wk-slide h2 span {
-  font-family: var(--r-font-mono);
-  color: var(--ui-green-bright);
+.wk-slide h1 .wk-logo {
+  width: 1.2em;
+  height: auto;
+  margin-inline: -0.15em;
+  vertical-align: -0.2em;
 }
 .wk-slide h3 {
   margin: 0.5rem 0 0;
@@ -547,8 +549,15 @@
   color: var(--ui-yellow);
 }
 .wk-gh {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   font: 600 1.1rem var(--r-font-mono);
   color: var(--ui-green-bright);
+}
+.wk-gh .wk-logo {
+  width: 2rem;
+  height: auto;
 }
 .wk-hint {
   color: var(--r-text-dim);
