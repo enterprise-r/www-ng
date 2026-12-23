@@ -54,7 +54,9 @@ html.is-hq body {
   min-height: 0;
 }
 
-html.is-hq footer { flex-shrink: 0; }
+html.is-hq footer {
+  flex-shrink: 0;
+}
 
 html.is-hq main.login {
   flex: 1 1 auto;
@@ -64,7 +66,9 @@ html.is-hq main.login {
   overflow: hidden;
 }
 
-html.is-hq .login-stack { display: none; }
+html.is-hq .login-stack {
+  display: none;
+}
 
 .login-hq,
 .login-hq iframe {
@@ -75,4 +79,6 @@ html.is-hq .login-stack { display: none; }
   border: 0;
 }
 
-.login-hq iframe { background: var(--ui-bg); }
+.login-hq iframe {
+  background: var(--ui-bg);
+}

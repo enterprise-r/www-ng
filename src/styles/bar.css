@@ -4,7 +4,9 @@
   --bar-pad: var(--r-bar-pad);
 }
 
-html { height: 100%; }
+html {
+  height: 100%;
+}
 
 /* One wallpaper for the site: hyper-j, cover, scrolling with the page.
    The page is at least 768px tall; a shorter window scrolls that layout,
@@ -71,7 +73,9 @@ body:has(> .r-bar) {
   padding-top: calc(var(--r-btn-h) + 2 * var(--r-bar-pad));
 }
 
-.r-bar { flex-wrap: wrap-reverse; }
+.r-bar {
+  flex-wrap: wrap-reverse;
+}
 
 /* Root crumb: the black logo, as tall as the crumb, so the crumb drops its vertical
    padding and clips the picture to its shape. Wide from 48rem, a little before the trail meets
@@ -87,8 +91,12 @@ body:has(> .r-bar) {
   cursor: default;
 }
 /* An account crumb keeps its written case. Button labels stay uppercase. */
-.r-bar .r-crumbs .r-crumb-literal { text-transform: none; }
-.r-bar .r-crumbs .r-crumb-root picture { display: contents; }
+.r-bar .r-crumbs .r-crumb-literal {
+  text-transform: none;
+}
+.r-bar .r-crumbs .r-crumb-root picture {
+  display: contents;
+}
 .r-bar .r-crumbs .r-crumb-root img {
   display: block;
   height: var(--r-btn-h);
@@ -100,4 +108,7 @@ html:is(.is-home, .is-about) footer a {
   color: var(--ui-fg);
 }
 
-main { flex: 1 0 auto; width: 100%; }
+main {
+  flex: 1 0 auto;
+  width: 100%;
+}

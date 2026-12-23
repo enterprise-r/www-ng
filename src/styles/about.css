@@ -110,7 +110,9 @@ main.about {
   border-color: var(--ui-green-bright);
 }
 
-.email-at { color: var(--ui-orange); }
+.email-at {
+  color: var(--ui-orange);
+}
 
 /* Wide: the two terminals leave the column and share one box.
    The paragraph plate is the anchor: its top, its right inset and its width.
@@ -125,7 +127,10 @@ main.about {
     --about-inset-r: clamp(3.5rem, calc(16vw - 1rem), 17rem);
     /* 21.5rem keeps "1 readable source" on one line at the wide breakpoint. */
     --about-plate-w: min(34rem, max(21.5rem, 34vw));
-    --about-body-top: calc(clamp(4rem, calc(var(--about-h) * 0.53), calc(var(--about-h) - 22rem)) + var(--wall-shift));
+    --about-body-top: calc(
+      clamp(4rem, calc(var(--about-h) * 0.53), calc(var(--about-h) - 22rem)) +
+      var(--wall-shift)
+    );
     --about-head-lead: 7.6rem;
     --about-head-top: max(4.75rem, calc(var(--about-body-top) - var(--about-head-lead)));
   }

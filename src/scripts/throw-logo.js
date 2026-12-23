@@ -76,7 +76,8 @@ function fly(el, rect) {
   }
 
   function paint() {
-    el.style.transform = "translate(" + (x - Wd / 2) + "px," + (y - Hd / 2) + "px) rotate(" + ang + "rad)";
+    el.style.transform =
+      "translate(" + (x - Wd / 2) + "px," + (y - Hd / 2) + "px) rotate(" + ang + "rad)";
   }
 
   function corners() {
@@ -84,15 +85,20 @@ function fly(el, rect) {
     const hh = Hd / 2;
     const c = Math.cos(ang);
     const s = Math.sin(ang);
-    return [[-hw, -hh], [hw, -hh], [hw, hh], [-hw, hh]].map((p) => [p[0] * c - p[1] * s, p[0] * s + p[1] * c]);
+    return [
+      [-hw, -hh],
+      [hw, -hh],
+      [hw, hh],
+      [-hw, hh],
+    ].map((p) => [p[0] * c - p[1] * s, p[0] * s + p[1] * c]);
   }
 
   // Inward normal, and how far a corner offset (px, py) sits past that wall.
   const walls = [
     { nx: 1, ny: 0, pen: (px) => -(x + px) },
-    { nx: -1, ny: 0, pen: (px) => (x + px) - W },
+    { nx: -1, ny: 0, pen: (px) => x + px - W },
     { nx: 0, ny: 1, pen: (_px, py) => -(y + py) },
-    { nx: 0, ny: -1, pen: (_px, py) => (y + py) - H },
+    { nx: 0, ny: -1, pen: (_px, py) => y + py - H },
   ];
 
   function collide(bounce) {
@@ -120,10 +126,10 @@ function fly(el, rect) {
         const vn = vcx * wl.nx + vcy * wl.ny;
         if (vn < 0) {
           const rn = rx * wl.ny - ry * wl.nx;
-          const j = -(1.8) * vn / (1 + rn * rn / I);
+          const j = (-1.8 * vn) / (1 + (rn * rn) / I);
           vx += j * wl.nx;
           vy += j * wl.ny;
-          w += rn * j / I;
+          w += (rn * j) / I;
         }
       }
     }

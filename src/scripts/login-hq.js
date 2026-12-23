@@ -164,21 +164,27 @@ export function enhanceEnter(link) {
   function readIcons(doc) {
     return [...doc.querySelectorAll("link[rel]")].flatMap((linkEl) => {
       if (!isIcon(linkEl) || !linkEl.href) return [];
-      return [{
-        rel: linkEl.getAttribute("rel"),
-        type: linkEl.getAttribute("type") || "",
-        sizes: linkEl.getAttribute("sizes") || "",
-        media: linkEl.getAttribute("media") || "",
-        href: linkEl.href,
-      }];
+      return [
+        {
+          rel: linkEl.getAttribute("rel"),
+          type: linkEl.getAttribute("type") || "",
+          sizes: linkEl.getAttribute("sizes") || "",
+          media: linkEl.getAttribute("media") || "",
+          href: linkEl.href,
+        },
+      ];
     });
   }
 
   function applyIcons(icons) {
-    const sig = icons.map((icon) => [icon.rel, icon.type, icon.sizes, icon.media, icon.href].join("|")).join("\n");
+    const sig = icons
+      .map((icon) => [icon.rel, icon.type, icon.sizes, icon.media, icon.href].join("|"))
+      .join("\n");
     if (sig === iconSig) return;
     if (!savedIcons) {
-      savedIcons = [...document.head.querySelectorAll("link[rel]")].filter(isIcon).map((linkEl) => linkEl.cloneNode(true));
+      savedIcons = [...document.head.querySelectorAll("link[rel]")]
+        .filter(isIcon)
+        .map((linkEl) => linkEl.cloneNode(true));
     }
     document.head.querySelectorAll("link[rel]").forEach((linkEl) => {
       if (isIcon(linkEl)) linkEl.remove();

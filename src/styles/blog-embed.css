@@ -15,7 +15,9 @@ html:has(main.blog-embed) .r-bar {
   flex-shrink: 0;
 }
 
-html:has(main.blog-embed) footer { flex-shrink: 0; }
+html:has(main.blog-embed) footer {
+  flex-shrink: 0;
+}
 
 main.blog-embed {
   flex: 1 1 auto;
