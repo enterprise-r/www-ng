@@ -132,6 +132,9 @@
 .wk-ps {
   color: var(--ui-cyan);
 }
+.wk-sign {
+  color: var(--wk-c);
+}
 .wk-cmd {
   color: var(--ui-fg-bright);
 }

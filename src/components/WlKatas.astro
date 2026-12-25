@@ -292,7 +292,10 @@ import "../styles/wl-katas.css";
   function prompt(branch: string | null) {
     const p = document.createElement("span");
     p.className = "wk-ps";
-    p.textContent = `~/app${branch ? ` (${branch})` : ""} $ `;
+    const sign = document.createElement("span");
+    sign.className = "wk-sign";
+    sign.textContent = "$";
+    p.append(`~/app${branch ? ` (${branch})` : ""} `, sign, " ");
     return p;
   }
 
