@@ -677,7 +677,7 @@
             [0.0, "dirty -"],
             [0.6, "line -"],
             [0.6, "main +2 -1"],
-            [1.1, "pr wl-katas-sandbox#1"]
+            [1.1, "pr wl-katas-sandbox#1 draft"]
           ],
           "frames": [],
           "rc": 0,
