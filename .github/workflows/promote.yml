@@ -1,8 +1,10 @@
 name: Promote
 
-# Fast-forwards main of the repository in PROMOTE_TO to a commit of main, once the production
-# environment approves. Unset, as on production, it does nothing.
+# Landing on main fast-forwards main of the repository in PROMOTE_TO to that commit, once the
+# production environment approves. Unset, as on production, it does nothing.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
     inputs:
       commit:
@@ -18,7 +20,7 @@ concurrency:
 
 jobs:
   promote:
-    if: vars.PROMOTE_TO != ''
+    if: vars.PROMOTE_TO != '' && github.ref_name == 'main'
     runs-on: ubuntu-latest
     environment: production
     steps:
@@ -28,7 +30,7 @@ jobs:
           persist-credentials: false
       - env:
           PROMOTE_TOKEN: ${{ secrets.PROMOTE_TOKEN }}
-          COMMIT: ${{ inputs.commit }}
+          COMMIT: ${{ inputs.commit || github.sha }}
         run: |
           auth=$(printf 'x-access-token:%s' "$PROMOTE_TOKEN" | base64 -w0)
           echo "::add-mask::$auth"
