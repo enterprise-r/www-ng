@@ -138,10 +138,6 @@
 .wk-cmd {
   color: var(--ui-fg-bright);
 }
-.wk-dim {
-  color: var(--r-text-dim);
-  opacity: 0.6;
-}
 .wk-dry {
   color: var(--ui-yellow);
 }

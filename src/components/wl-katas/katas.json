@@ -200,16 +200,7 @@
           "who": "alice",
           "cmd": "wl push",
           "caption": "push publishes it and tracks origin/login.",
-          "lines": [
-            [2.0, "remote: "],
-            [2.0, "remote: Create a pull request for 'login' on GitHub by visiting:        "],
-            [
-              2.0,
-              "remote:      https://github.com/enterprise-r/wl-katas-sandbox/pull/new/login        "
-            ],
-            [2.0, "remote: "],
-            [2.0, "login pushed"]
-          ],
+          "lines": [[2.0, "!PR"], [2.0, "login pushed"]],
           "frames": [],
           "rc": 0,
           "secs": 2.0,
@@ -2306,19 +2297,7 @@
           "who": "bob",
           "cmd": "wl push",
           "caption": "And pushes it.",
-          "lines": [
-            [2.2, "remote: "],
-            [
-              2.2,
-              "remote: Create a pull request for 'dark-mode' on GitHub by visiting:        "
-            ],
-            [
-              2.2,
-              "remote:      https://github.com/enterprise-r/wl-katas-sandbox/pull/new/dark-mode        "
-            ],
-            [2.2, "remote: "],
-            [2.2, "dark-mode pushed"]
-          ],
+          "lines": [[2.2, "!PR"], [2.2, "dark-mode pushed"]],
           "frames": [],
           "rc": 0,
           "secs": 2.2,
@@ -2532,16 +2511,7 @@
           "who": "bob",
           "cmd": "wl push",
           "caption": "And pushes.",
-          "lines": [
-            [2.0, "remote: "],
-            [2.0, "remote: Create a pull request for 'search' on GitHub by visiting:        "],
-            [
-              2.0,
-              "remote:      https://github.com/enterprise-r/wl-katas-sandbox/pull/new/search        "
-            ],
-            [2.0, "remote: "],
-            [2.0, "search pushed"]
-          ],
+          "lines": [[2.0, "!PR"], [2.0, "search pushed"]],
           "frames": [],
           "rc": 0,
           "secs": 2.0,
@@ -3845,19 +3815,7 @@
           "who": "alice",
           "cmd": "wl push",
           "caption": "And pushes it.",
-          "lines": [
-            [2.0, "remote: "],
-            [
-              2.0,
-              "remote: Create a pull request for 'profile' on GitHub by visiting:        "
-            ],
-            [
-              2.0,
-              "remote:      https://github.com/enterprise-r/wl-katas-sandbox/pull/new/profile        "
-            ],
-            [2.0, "remote: "],
-            [2.0, "profile pushed"]
-          ],
+          "lines": [[2.0, "!PR"], [2.0, "profile pushed"]],
           "frames": [],
           "rc": 0,
           "secs": 2.0,

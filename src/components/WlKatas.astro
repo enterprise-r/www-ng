@@ -306,7 +306,7 @@ import "../styles/wl-katas.css";
       if (t > upto) return;
       const s = document.createElement("span");
       const listed = /^[0-9a-f]{7}  # /.test(line);
-      s.className = line.startsWith("remote:") ? "wk-dim" : line.endsWith("(dry-run)") ? "wk-dry" : st.rc && !listed && i === last ? "wk-err" : "";
+      s.className = line.endsWith("(dry-run)") ? "wk-dry" : st.rc && !listed && i === last ? "wk-err" : "";
       s.textContent = line + "\n";
       frag.append(s);
     });
