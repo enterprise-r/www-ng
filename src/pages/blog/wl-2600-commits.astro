@@ -1,0 +1,56 @@
+---
+import { postBySlug, postHref } from "../../blog";
+import Base from "../../layouts/Base.astro";
+import Lightbox from "../../components/Lightbox.astro";
+import "../../styles/theme/doc.css";
+import "../../styles/blog-post.css";
+
+const post = postBySlug("wl-2600-commits");
+const page = {
+  title: `${post.title} · enterprise-R`,
+  description: post.description,
+};
+const dir = `/blog/${post.slug}`;
+---
+<Base title={page.title} description={page.description} trail={[{ href: postHref(post), label: post.title }]}>
+  <main class="r-column">
+    <div class="r-doc post-borderless">
+      <h1>{post.title}</h1>
+      <div class="post-pair">
+        <figure class="post-image post-counts">
+          <a href={`${dir}/commit-counts.webp`} data-avif={`${dir}/commit-counts.avif`} data-lightbox="wl">
+            <picture>
+              <source srcset={`${dir}/commit-counts.avif`} type="image/avif">
+              <img src={`${dir}/commit-counts.webp`} width="580" height="460" alt="2,600 commits: 40% between 22:00 and 06:00, 219 on 202612.06, the busiest day, 30 repositories in 91 days" decoding="async">
+            </picture>
+          </a>
+        </figure>
+        <figure class="post-image post-bands">
+          <a href={`${dir}/commit-bands.webp`} data-avif={`${dir}/commit-bands.avif`} data-lightbox="wl">
+            <picture>
+              <source srcset={`${dir}/commit-bands.avif`} type="image/avif">
+              <img src={`${dir}/commit-bands.webp`} width="1120" height="412" alt="Ridgelines of commits per day, one band per repository, from 202609.24 to 202612.23" decoding="async">
+            </picture>
+          </a>
+          <figcaption>Commits per day, repository by repository, from 202609.24 to 202612.23.</figcaption>
+        </figure>
+      </div>
+      <p>We are three months in, and we built <a href="https://github.com/enterprise-r/wl/blob/main/README.md">wl</a> along the way. It is one piece we can release early, in the open. wl 0.2.2 is out.</p>
+      <p>The <a href="/blog/wl-dojo/">wl git dojo</a> showed the moves. This is what they add up to.</p>
+      <p>2,600 commits in 91 days, across 30 repositories. Every history is linear and every commit is signed.</p>
+      <p>Main is the only long-lived branch. Worklines are short-lived, and each one lands on main by fast-forward. We merge a lot.</p>
+      <p>wl adds to git and gh, one move at a time, and lists what a rewrite or a landing would do before doing it.</p>
+      <p>wl is open source. Ask your agent what it thinks about <a class="post-repo" href="https://github.com/enterprise-r/wl">https://github.com/enterprise-r/wl</a></p>
+      <figure class="post-image post-trunk">
+        <a href={`${dir}/tree-trunk.webp`} data-avif={`${dir}/tree-trunk.avif`} data-lightbox="wl">
+          <picture>
+            <source srcset={`${dir}/tree-trunk.avif`} type="image/avif">
+            <img src={`${dir}/tree-trunk.webp`} width="1320" height="1300" alt="A tree trunk seen from above, each commit a mark on its ring, placed by day and hour" loading="lazy" decoding="async">
+          </picture>
+        </a>
+        <figcaption>Each ring is a day, each mark a commit, placed by hour.</figcaption>
+      </figure>
+    </div>
+    <Lightbox borderless />
+  </main>
+</Base>
