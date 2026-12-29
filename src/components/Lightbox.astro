@@ -3,8 +3,13 @@
 // the full WebP and carries data-avif; its image's alt is the caption. The arrows step
 // through the link's group. Without the script, the link opens the image.
 import "../styles/lightbox.css";
+
+interface Props {
+  borderless?: boolean;
+}
+const { borderless = false } = Astro.props;
 ---
-<dialog class="lightbox" closedby="any" aria-label="Image viewer">
+<dialog class:list={["lightbox", { "lightbox-borderless": borderless }]} closedby="any" aria-label="Image viewer">
   <picture>
     <source type="image/avif">
     <img alt="">

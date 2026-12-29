@@ -6,6 +6,13 @@ export const feed = {
 
 export const posts = [
   {
+    title: "2,600 commits & wl",
+    slug: "wl-2600-commits",
+    date: new Date("2026-12-29T00:00:00Z"),
+    description:
+      "wl 0.2.2 is out. We built wl along the way and are releasing it early: 2,600 commits in 91 days, across 30 repositories with linear histories and signed commits.",
+  },
+  {
     title: "wl git dojo",
     slug: "wl-dojo",
     date: new Date("2026-12-23T00:00:00Z"),
